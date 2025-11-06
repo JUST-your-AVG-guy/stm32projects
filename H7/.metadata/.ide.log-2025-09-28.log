@@ -1,0 +1,60 @@
+2025-09-29 01:54:18,754 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 806489560 Bytes (1073741824)
+2025-09-29 01:54:20,200 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 832858864 Bytes (1073741824)
+2025-09-29 01:54:21,015 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 866103448 Bytes (1073741824)
+2025-09-29 01:54:21,485 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: FDCAN
+2025-09-29 01:54:21,486 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: RCC
+2025-09-29 01:54:21,486 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: FDCAN
+2025-09-29 01:54:21,486 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: MEMORYMAP
+2025-09-29 01:54:21,486 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: SYS
+2025-09-29 01:54:21,486 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: ADC
+2025-09-29 01:54:21,486 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: NVIC
+2025-09-29 01:54:21,494 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: GPIO
+2025-09-29 01:54:21,497 [INFO] CodeGenerator:892 - code generatio: config db path: C:\ST\STM32CubeIDE_1.18.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.15.0.202507011659\\db\
+2025-09-29 01:54:21,561 [WARN] IP:2250 - ClockDivider not found: check if there is a RefParameter without a condition.
+2025-09-29 01:54:21,563 [WARN] IP:2250 - ClockDividerCCU not found: check if there is a RefParameter without a condition.
+2025-09-29 01:54:21,563 [WARN] IP:2250 - MinOscClkPeriodsCCU not found: check if there is a RefParameter without a condition.
+2025-09-29 01:54:21,564 [WARN] IP:2250 - TimeQuantaPerBitTimeCCU not found: check if there is a RefParameter without a condition.
+2025-09-29 01:54:21,564 [WARN] IP:2250 - WatchdogStartValueCCU not found: check if there is a RefParameter without a condition.
+2025-09-29 01:54:21,578 [WARN] IP:2250 - ClockDivider not found: check if there is a RefParameter without a condition.
+2025-09-29 01:54:21,579 [WARN] IP:2250 - ClockDividerCCU not found: check if there is a RefParameter without a condition.
+2025-09-29 01:54:21,579 [WARN] IP:2250 - MinOscClkPeriodsCCU not found: check if there is a RefParameter without a condition.
+2025-09-29 01:54:21,579 [WARN] IP:2250 - TimeQuantaPerBitTimeCCU not found: check if there is a RefParameter without a condition.
+2025-09-29 01:54:21,579 [WARN] IP:2250 - WatchdogStartValueCCU not found: check if there is a RefParameter without a condition.
+2025-09-29 01:54:21,971 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\H7\live\MXTmpFiles\license.tmp_save
+2025-09-29 01:54:22,342 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\H7\live\MXTmpFiles\license.tmp
+2025-09-29 01:54:23,059 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\H7\live\MXTmpFiles\gpio.tmp_save
+2025-09-29 01:54:23,230 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\H7\live\MXTmpFiles\gpio.tmp
+2025-09-29 01:54:25,374 [WARN] IPConfigManager:103 - WARNING: Missing Config File for MEMORYMAP ip!!
+2025-09-29 01:54:26,137 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\H7\live\MXTmpFiles\cortex.tmp_save
+2025-09-29 01:54:26,238 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\H7\live\MXTmpFiles\cortex.tmp
+2025-09-29 01:54:26,265 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\H7\live\Core\Src\stm32h7xx_it.c_save
+2025-09-29 01:54:26,783 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\H7\live\Core\Src\stm32h7xx_it.c
+2025-09-29 01:54:26,801 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\H7\live\Core\Inc\stm32h7xx_it.h_save
+2025-09-29 01:54:26,884 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\H7\live\Core\Inc\stm32h7xx_it.h
+2025-09-29 01:54:27,610 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\H7\live\Core\Src\stm32h7xx_hal_msp.c_save
+2025-09-29 01:54:27,786 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\H7\live\Core\Src\stm32h7xx_hal_msp.c
+2025-09-29 01:54:27,801 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\H7\live\MXTmpFiles\system.tmp_save
+2025-09-29 01:54:27,942 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\H7\live\MXTmpFiles\system.tmp
+2025-09-29 01:54:27,976 [INFO] CodeEngine:321 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\H7\live\Core\Inc\stm32h7xx_hal_conf.h_save
+2025-09-29 01:54:28,124 [INFO] CodeEngine:345 - Generated code: C:\Users\aravi\STM32CubeIDE\H7\live\Core\Inc\stm32h7xx_hal_conf.h
+2025-09-29 01:54:28,185 [INFO] ApiDbMcu:532 - Load IP Config File for ADC3
+2025-09-29 01:54:28,195 [INFO] ApiDbMcu:532 - Load IP Config File for FDCAN1
+2025-09-29 01:54:28,204 [INFO] ApiDbMcu:532 - Load IP Config File for FDCAN2
+2025-09-29 01:54:28,211 [INFO] ApiDbMcu:532 - Load IP Config File for RCC
+2025-09-29 01:54:28,234 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\H7\live\Core\Inc\main.h_save
+2025-09-29 01:54:28,362 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\H7\live\Core\Inc\main.h
+2025-09-29 01:54:28,371 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\H7\live\Core\Src\main.c_save
+2025-09-29 01:54:28,528 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\H7\live\Core\Src\main.c
+2025-09-29 01:54:29,127 [INFO] ProjectBuilder:3606 - Time for Copy HAL[1] : 308mS.
+2025-09-29 01:54:29,131 [INFO] ProjectBuilder:5216 - Project Generator version: 4.7.0-B52
+2025-09-29 01:54:29,220 [INFO] ConfigFileManager:1595 - The Die is : DIE450
+2025-09-29 01:54:29,230 [INFO] ApiDbMcu:532 - Load IP Config File for FATFS
+2025-09-29 01:54:29,236 [INFO] ApiDbMcu:532 - Load IP Config File for FREERTOS
+2025-09-29 01:54:29,242 [INFO] ApiDbMcu:532 - Load IP Config File for LIBJPEG
+2025-09-29 01:54:29,251 [INFO] ApiDbMcu:532 - Load IP Config File for LWIP
+2025-09-29 01:54:29,262 [INFO] ApiDbMcu:532 - Load IP Config File for MBEDTLS
+2025-09-29 01:54:29,269 [INFO] ApiDbMcu:532 - Load IP Config File for USB_DEVICE
+2025-09-29 01:54:29,276 [INFO] ApiDbMcu:532 - Load IP Config File for USB_HOST
+2025-09-29 01:54:30,975 [INFO] ProjectBuilder:5496 - Time for Generating toolchain IDE Files: 1844mS.
+2025-09-29 01:54:30,977 [INFO] ProjectBuilder:3463 - Time for Copy CMSIS : 1mS.
+2025-09-29 01:54:30,980 [INFO] ProjectBuilder:3463 - Time for Copy CMSIS : 0mS.

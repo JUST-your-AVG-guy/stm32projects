@@ -1,0 +1,10 @@
+20:05:42 **** Build of configuration Debug for project STM32H750B-DK ****
+make -j18 all 
+arm-none-eabi-size  STM32H750B-DK.elf 
+   text	   data	    bss	    dec	    hex	filename
+ 283808	  32772	 915608	1232188	 12cd3c	STM32H750B-DK.elf
+Finished building: default.size.stdout
+ 
+
+20:05:47 Build Finished. 0 errors, 0 warnings. (took 5s.251ms)
+

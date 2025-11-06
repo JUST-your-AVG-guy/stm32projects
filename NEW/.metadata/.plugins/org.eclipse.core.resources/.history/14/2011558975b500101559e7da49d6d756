@@ -1,0 +1,29 @@
+#include <gui/model/Model.hpp>
+#include <gui/model/ModelListener.hpp>
+#include "main.h"
+extern battery_t b;
+extern motor_t m;
+Model::Model() : modelListener(0)
+{
+
+}
+
+void Model::tick()
+{
+#ifndef SIMULATOR
+            b->voltage=44;
+            b->temp=45;
+            m->current=25;
+            m->temp=45;
+
+			modelListener->rpm(500);
+			modelListener->battery1(b);
+			modelListener->battery2(b);
+			modelListener->soc(78);
+			modelListener->motor(m);
+			//modelListener->target();
+
+
+#endif
+}
+

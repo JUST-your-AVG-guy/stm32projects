@@ -1,0 +1,40 @@
+#include <gui/model/Model.hpp>
+#include <gui/model/ModelListener.hpp>
+/*battery_t b;
+motor_t m;*/
+target_t t;
+system_t s;
+extern osMessageQueueId_t myQueue01Handle;
+Model::Model() : modelListener(0)
+{
+
+}
+
+void Model::tick()
+{
+#ifndef SIMULATOR
+            /*b.voltage=44;
+            b.temp=45;
+            m.current=25;
+            m.temp=45;*/
+            t.range=300;
+            t.speed=60;
+            strcpy(s.time,"09:45:36");
+            s.temp=31;
+            if(osMessageQueueGetCount(myQueue01Handle)>0)
+            	{
+            		if(osMessageQueueGet(myQueue01Handle,&r,0,0)==osOK)
+            				{
+			modelListener->rpm(r->rpm);
+			modelListener->battery1(r->battery1);
+			modelListener->battery2(r->battery2);
+			modelListener->soc(r->soc);
+			modelListener->motor(r->motor);
+			modelListener->target(t);
+			modelListener->system(s);
+            				}}
+
+
+#endif
+}
+

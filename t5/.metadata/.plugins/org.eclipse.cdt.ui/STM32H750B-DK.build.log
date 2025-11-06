@@ -1,0 +1,10 @@
+20:08:53 **** Incremental Build of configuration Debug for project STM32H750B-DK ****
+make -j18 all 
+arm-none-eabi-size  STM32H750B-DK.elf 
+   text	   data	    bss	    dec	    hex	filename
+ 193108	  32772	 909272	1135152	 115230	STM32H750B-DK.elf
+Finished building: default.size.stdout
+ 
+
+20:08:53 Build Finished. 0 errors, 0 warnings. (took 704ms)
+

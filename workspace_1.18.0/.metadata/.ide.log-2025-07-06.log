@@ -1,0 +1,37 @@
+2025-07-07 00:24:45,094 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 727510224 Bytes (1073741824)
+2025-07-07 00:24:47,790 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 744287440 Bytes (1073741824)
+2025-07-07 00:24:47,983 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 765258960 Bytes (1073741824)
+2025-07-07 00:24:48,557 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: NVIC
+2025-07-07 00:24:48,558 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: USART
+2025-07-07 00:24:48,558 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: TIM1_8
+2025-07-07 00:24:48,558 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: SYS
+2025-07-07 00:24:48,559 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: GPIO
+2025-07-07 00:24:48,559 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: RCC
+2025-07-07 00:24:48,561 [INFO] CodeGenerator:882 - code generatio: config db path: C:\ST\STM32CubeIDE_1.18.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.14.1.202504091515\\db\
+2025-07-07 00:24:48,767 [INFO] CodeEngine:263 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\understanding timers\MXTmpFiles\license.tmp_save
+2025-07-07 00:24:49,056 [INFO] CodeEngine:287 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\understanding timers\MXTmpFiles\license.tmp
+2025-07-07 00:24:49,090 [INFO] CodeEngine:263 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\understanding timers\MXTmpFiles\gpio.tmp_save
+2025-07-07 00:24:49,246 [INFO] CodeEngine:287 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\understanding timers\MXTmpFiles\gpio.tmp
+2025-07-07 00:24:49,423 [INFO] CodeEngine:263 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\understanding timers\Core\Src\stm32f4xx_it.c_save
+2025-07-07 00:24:49,735 [INFO] CodeEngine:287 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\understanding timers\Core\Src\stm32f4xx_it.c
+2025-07-07 00:24:49,741 [INFO] CodeEngine:263 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\understanding timers\Core\Inc\stm32f4xx_it.h_save
+2025-07-07 00:24:49,837 [INFO] CodeEngine:287 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\understanding timers\Core\Inc\stm32f4xx_it.h
+2025-07-07 00:24:49,855 [INFO] CodeEngine:263 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\understanding timers\Core\Src\stm32f4xx_hal_msp.c_save
+2025-07-07 00:24:50,027 [INFO] CodeEngine:287 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\understanding timers\Core\Src\stm32f4xx_hal_msp.c
+2025-07-07 00:24:50,031 [INFO] CodeEngine:263 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\understanding timers\MXTmpFiles\system.tmp_save
+2025-07-07 00:24:50,110 [INFO] CodeEngine:287 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\understanding timers\MXTmpFiles\system.tmp
+2025-07-07 00:24:50,125 [INFO] CodeEngine:319 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\understanding timers\Core\Inc\stm32f4xx_hal_conf.h_save
+2025-07-07 00:24:50,211 [INFO] CodeEngine:343 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\understanding timers\Core\Inc\stm32f4xx_hal_conf.h
+2025-07-07 00:24:50,272 [INFO] ApiDbMcu:508 - Load IP Config File for TIM3
+2025-07-07 00:24:50,275 [WARN] IPConfigManager:3790 - IP not found : TIM
+2025-07-07 00:24:50,276 [WARN] CodeGenerator:4198 - IP not found : null
+2025-07-07 00:24:50,285 [INFO] CodeEngine:263 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\understanding timers\Core\Inc\main.h_save
+2025-07-07 00:24:50,407 [INFO] CodeEngine:287 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\understanding timers\Core\Inc\main.h
+2025-07-07 00:24:50,413 [INFO] CodeEngine:263 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\understanding timers\Core\Src\main.c_save
+2025-07-07 00:24:50,588 [INFO] CodeEngine:287 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\understanding timers\Core\Src\main.c
+2025-07-07 00:24:50,898 [INFO] ProjectBuilder:3324 - Time for Copy HAL[1] : 96mS.
+2025-07-07 00:24:50,905 [INFO] ProjectBuilder:4912 - Project Generator version: 4.6.0.1-B1
+2025-07-07 00:24:50,972 [INFO] ConfigFileManager:1590 - The Die is : DIE433
+2025-07-07 00:24:52,079 [INFO] ProjectBuilder:5191 - Time for Generating toolchain IDE Files: 1174mS.
+2025-07-07 00:24:52,080 [INFO] ProjectBuilder:3181 - Time for Copy CMSIS : 0mS.
+2025-07-07 00:24:52,081 [INFO] ProjectBuilder:3181 - Time for Copy CMSIS : 0mS.

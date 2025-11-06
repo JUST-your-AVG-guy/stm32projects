@@ -1,0 +1,10 @@
+13:25:59 **** Incremental Build of configuration Debug for project understanding timers ****
+make -j18 all 
+arm-none-eabi-size  understanding\ timers.elf 
+   text	   data	    bss	    dec	    hex	filename
+  13604	     92	   2100	  15796	   3db4	understanding timers.elf
+Finished building: default.size.stdout
+ 
+
+13:25:59 Build Finished. 0 errors, 0 warnings. (took 187ms)
+

@@ -1,0 +1,32 @@
+2025-06-08 00:37:43,356 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 891225120 Bytes (1073741824)
+2025-06-08 00:37:43,784 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: NVIC
+2025-06-08 00:37:43,785 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: USART
+2025-06-08 00:37:43,785 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: USART
+2025-06-08 00:37:43,785 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: SYS
+2025-06-08 00:37:43,787 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: GPIO
+2025-06-08 00:37:43,787 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: RCC
+2025-06-08 00:37:43,790 [INFO] CodeGenerator:882 - code generatio: config db path: C:\ST\STM32CubeIDE_1.18.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.14.1.202504091515\\db\
+2025-06-08 00:37:43,915 [INFO] CodeEngine:263 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\UART3\MXTmpFiles\license.tmp_save
+2025-06-08 00:37:44,233 [INFO] CodeEngine:287 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\UART3\MXTmpFiles\license.tmp
+2025-06-08 00:37:44,287 [INFO] CodeEngine:263 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\UART3\MXTmpFiles\gpio.tmp_save
+2025-06-08 00:37:44,498 [INFO] CodeEngine:287 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\UART3\MXTmpFiles\gpio.tmp
+2025-06-08 00:37:44,661 [INFO] CodeEngine:263 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\UART3\Core\Src\stm32f4xx_it.c_save
+2025-06-08 00:37:44,929 [INFO] CodeEngine:287 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\UART3\Core\Src\stm32f4xx_it.c
+2025-06-08 00:37:44,940 [INFO] CodeEngine:263 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\UART3\Core\Inc\stm32f4xx_it.h_save
+2025-06-08 00:37:45,045 [INFO] CodeEngine:287 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\UART3\Core\Inc\stm32f4xx_it.h
+2025-06-08 00:37:45,063 [INFO] CodeEngine:263 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\UART3\Core\Src\stm32f4xx_hal_msp.c_save
+2025-06-08 00:37:45,239 [INFO] CodeEngine:287 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\UART3\Core\Src\stm32f4xx_hal_msp.c
+2025-06-08 00:37:45,245 [INFO] CodeEngine:263 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\UART3\MXTmpFiles\system.tmp_save
+2025-06-08 00:37:45,340 [INFO] CodeEngine:287 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\UART3\MXTmpFiles\system.tmp
+2025-06-08 00:37:45,361 [INFO] CodeEngine:319 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\UART3\Core\Inc\stm32f4xx_hal_conf.h_save
+2025-06-08 00:37:45,461 [INFO] CodeEngine:343 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\UART3\Core\Inc\stm32f4xx_hal_conf.h
+2025-06-08 00:37:45,510 [INFO] CodeEngine:263 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\UART3\Core\Inc\main.h_save
+2025-06-08 00:37:45,659 [INFO] CodeEngine:287 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\UART3\Core\Inc\main.h
+2025-06-08 00:37:45,667 [INFO] CodeEngine:263 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\UART3\Core\Src\main.c_save
+2025-06-08 00:37:45,847 [INFO] CodeEngine:287 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\UART3\Core\Src\main.c
+2025-06-08 00:37:46,449 [INFO] ProjectBuilder:3324 - Time for Copy HAL[1] : 321mS.
+2025-06-08 00:37:46,457 [INFO] ProjectBuilder:4912 - Project Generator version: 4.6.0.1-B1
+2025-06-08 00:37:46,598 [INFO] ConfigFileManager:1590 - The Die is : DIE433
+2025-06-08 00:37:47,764 [INFO] ProjectBuilder:5191 - Time for Generating toolchain IDE Files: 1306mS.
+2025-06-08 00:37:47,765 [INFO] ProjectBuilder:3181 - Time for Copy CMSIS : 1mS.
+2025-06-08 00:37:47,768 [INFO] ProjectBuilder:3181 - Time for Copy CMSIS : 0mS.

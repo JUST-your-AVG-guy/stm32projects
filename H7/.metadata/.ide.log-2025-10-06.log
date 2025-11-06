@@ -1,0 +1,75 @@
+2025-10-07 00:02:41,375 [INFO] WebApp:194 - Connection lost
+2025-10-07 00:02:41,801 [INFO] WebApp:191 - Connection restablished
+2025-10-07 00:02:44,801 [INFO] WebApp:194 - Connection lost
+2025-10-07 00:02:45,317 [INFO] WebApp:191 - Connection restablished
+2025-10-07 00:09:41,098 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 718776792 Bytes (1073741824)
+2025-10-07 00:09:43,593 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 741445096 Bytes (1073741824)
+2025-10-07 00:09:44,322 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 800923824 Bytes (1073741824)
+2025-10-07 00:09:45,301 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: RCC
+2025-10-07 00:09:45,304 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: FDCAN
+2025-10-07 00:09:45,304 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: SYS
+2025-10-07 00:09:45,304 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: NUCLEO-G491RE
+2025-10-07 00:09:45,304 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: NVIC
+2025-10-07 00:09:45,305 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: GPIO
+2025-10-07 00:09:45,306 [INFO] CodeGenerator:892 - code generatio: config db path: C:\ST\STM32CubeIDE_1.18.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.15.0.202507011659\\db\
+2025-10-07 00:09:45,308 [WARN] IP:2250 - MessageRAMOffset not found: check if there is a RefParameter without a condition.
+2025-10-07 00:09:45,308 [WARN] IP:2250 - RxFifo0ElmtsNbr not found: check if there is a RefParameter without a condition.
+2025-10-07 00:09:45,308 [WARN] IP:2250 - RxFifo0ElmtSize not found: check if there is a RefParameter without a condition.
+2025-10-07 00:09:45,308 [WARN] IP:2250 - RxFifo1ElmtsNbr not found: check if there is a RefParameter without a condition.
+2025-10-07 00:09:45,308 [WARN] IP:2250 - RxFifo1ElmtSize not found: check if there is a RefParameter without a condition.
+2025-10-07 00:09:45,308 [WARN] IP:2250 - RxBuffersNbr not found: check if there is a RefParameter without a condition.
+2025-10-07 00:09:45,308 [WARN] IP:2250 - RxBufferSize not found: check if there is a RefParameter without a condition.
+2025-10-07 00:09:45,309 [WARN] IP:2250 - TxEventsNbr not found: check if there is a RefParameter without a condition.
+2025-10-07 00:09:45,309 [WARN] IP:2250 - TxBuffersNbr not found: check if there is a RefParameter without a condition.
+2025-10-07 00:09:45,309 [WARN] IP:2250 - TxFifoQueueElmtsNbr not found: check if there is a RefParameter without a condition.
+2025-10-07 00:09:45,309 [WARN] IP:2250 - TxElmtSize not found: check if there is a RefParameter without a condition.
+2025-10-07 00:09:45,309 [WARN] IP:2250 - ClockCalibrationCCU not found: check if there is a RefParameter without a condition.
+2025-10-07 00:09:45,309 [WARN] IP:2250 - ClockDividerCCU not found: check if there is a RefParameter without a condition.
+2025-10-07 00:09:45,309 [WARN] IP:2250 - MinOscClkPeriodsCCU not found: check if there is a RefParameter without a condition.
+2025-10-07 00:09:45,309 [WARN] IP:2250 - TimeQuantaPerBitTimeCCU not found: check if there is a RefParameter without a condition.
+2025-10-07 00:09:45,310 [WARN] IP:2250 - WatchdogStartValueCCU not found: check if there is a RefParameter without a condition.
+2025-10-07 00:09:45,676 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\H7\g4_test\MXTmpFiles\license.tmp_save
+2025-10-07 00:09:45,956 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\H7\g4_test\MXTmpFiles\license.tmp
+2025-10-07 00:09:46,043 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\H7\g4_test\MXTmpFiles\gpio.tmp_save
+2025-10-07 00:09:46,195 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\H7\g4_test\MXTmpFiles\gpio.tmp
+2025-10-07 00:09:46,379 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\H7\g4_test\Core\Inc\stm32g4xx_nucleo_conf.h_save
+2025-10-07 00:09:46,493 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\H7\g4_test\Core\Inc\stm32g4xx_nucleo_conf.h
+2025-10-07 00:09:46,499 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\H7\g4_test\MXTmpFiles\bsp_inc.tmp_save
+2025-10-07 00:09:46,597 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\H7\g4_test\MXTmpFiles\bsp_inc.tmp
+2025-10-07 00:09:46,607 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\H7\g4_test\MXTmpFiles\bsp_common_vars.tmp_save
+2025-10-07 00:09:46,723 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\H7\g4_test\MXTmpFiles\bsp_common_vars.tmp
+2025-10-07 00:09:46,732 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\H7\g4_test\MXTmpFiles\bsp_common_init.tmp_save
+2025-10-07 00:09:46,810 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\H7\g4_test\MXTmpFiles\bsp_common_init.tmp
+2025-10-07 00:09:46,818 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\H7\g4_test\MXTmpFiles\bsp_common_demo_before_while.tmp_save
+2025-10-07 00:09:46,908 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\H7\g4_test\MXTmpFiles\bsp_common_demo_before_while.tmp
+2025-10-07 00:09:46,914 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\H7\g4_test\MXTmpFiles\bsp_common_demo_inside_while.tmp_save
+2025-10-07 00:09:47,013 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\H7\g4_test\MXTmpFiles\bsp_common_demo_inside_while.tmp
+2025-10-07 00:09:47,021 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\H7\g4_test\MXTmpFiles\bsp_common_demo_fct.tmp_save
+2025-10-07 00:09:47,134 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\H7\g4_test\MXTmpFiles\bsp_common_demo_fct.tmp
+2025-10-07 00:09:47,164 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\H7\g4_test\Core\Src\stm32g4xx_it.c_save
+2025-10-07 00:09:47,688 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\H7\g4_test\Core\Src\stm32g4xx_it.c
+2025-10-07 00:09:47,704 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\H7\g4_test\Core\Inc\stm32g4xx_it.h_save
+2025-10-07 00:09:47,796 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\H7\g4_test\Core\Inc\stm32g4xx_it.h
+2025-10-07 00:09:47,820 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\H7\g4_test\Core\Src\stm32g4xx_hal_msp.c_save
+2025-10-07 00:09:48,049 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\H7\g4_test\Core\Src\stm32g4xx_hal_msp.c
+2025-10-07 00:09:48,062 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\H7\g4_test\MXTmpFiles\system.tmp_save
+2025-10-07 00:09:48,131 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\H7\g4_test\MXTmpFiles\system.tmp
+2025-10-07 00:09:48,150 [INFO] CodeEngine:321 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\H7\g4_test\Core\Inc\stm32g4xx_hal_conf.h_save
+2025-10-07 00:09:48,237 [INFO] CodeEngine:345 - Generated code: C:\Users\aravi\STM32CubeIDE\H7\g4_test\Core\Inc\stm32g4xx_hal_conf.h
+2025-10-07 00:09:48,272 [WARN] IPConfigManager:3238 - Warning: the RefConfig RCC_CommonPeriphClockConfig is not available in your config.xml file
+2025-10-07 00:09:48,289 [INFO] ApiDbMcu:532 - Load IP Config File for FDCAN1
+2025-10-07 00:09:48,297 [INFO] ApiDbMcu:532 - Load IP Config File for RCC
+2025-10-07 00:09:48,313 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\H7\g4_test\Core\Inc\main.h_save
+2025-10-07 00:09:48,443 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\H7\g4_test\Core\Inc\main.h
+2025-10-07 00:09:48,457 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\H7\g4_test\Core\Src\main.c_save
+2025-10-07 00:09:48,595 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\H7\g4_test\Core\Src\main.c
+2025-10-07 00:09:49,015 [INFO] ProjectBuilder:3606 - Time for Copy HAL[1] : 176mS.
+2025-10-07 00:09:49,022 [INFO] ProjectBuilder:5216 - Project Generator version: 4.7.0-B52
+2025-10-07 00:09:49,160 [INFO] ConfigFileManager:1595 - The Die is : DIE479
+2025-10-07 00:09:49,169 [INFO] ApiDbMcu:532 - Load IP Config File for FATFS
+2025-10-07 00:09:49,177 [INFO] ApiDbMcu:532 - Load IP Config File for FREERTOS
+2025-10-07 00:09:49,189 [INFO] ApiDbMcu:532 - Load IP Config File for USBPD
+2025-10-07 00:09:49,199 [INFO] ApiDbMcu:532 - Load IP Config File for USB_DEVICE
+2025-10-07 00:09:50,970 [INFO] ProjectBuilder:5496 - Time for Generating toolchain IDE Files: 1948mS.
+2025-10-07 00:09:50,972 [INFO] ProjectBuilder:3463 - Time for Copy CMSIS : 1mS.
+2025-10-07 00:09:50,977 [INFO] ProjectBuilder:3463 - Time for Copy CMSIS : 2mS.

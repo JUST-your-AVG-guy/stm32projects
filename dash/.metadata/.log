@@ -1,0 +1,67 @@
+!SESSION 2025-10-27 18:39:27.726 -----------------------------------------------
+eclipse.buildId=Version 1.19.0
+java.version=21.0.3
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_IN
+Framework arguments:  C:\TouchGFXProjects\dashboard1\STM32CubeIDE\.cproject
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 C:\TouchGFXProjects\dashboard1\STM32CubeIDE\.cproject
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 4 4 2025-10-27 18:39:57.526
+!MESSAGE CubeMX plugin appears to be active, Log4j initialization might be too late.
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 1 1 2025-10-27 18:39:57.528
+!MESSAGE Log4j2 initialized with config file C:\Users\aravi\STM32CubeIDE\dash\.metadata\.log4j2.xml
+
+!ENTRY com.st.stm32cube.ide.mcu.ide 1 1 2025-10-27 18:40:02.174
+!MESSAGE Started RMI Server, listening on port 41337
+
+!ENTRY org.eclipse.cdt.core 1 0 2025-10-27 18:40:21.859
+!MESSAGE Indexed 'STM32H750B-DK' (155 sources, 380 headers) in 17.1 sec: 35,716 declarations; 159,904 references; 7 unresolved inclusions; 226 syntax errors; 3,569 unresolved names (1.8%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2025-10-27 18:48:03.365
+!MESSAGE Indexed 'STM32H750B-DK' (156 sources, 381 headers) in 9.31 sec: 35,824 declarations; 163,379 references; 0 unresolved inclusions; 75 syntax errors; 543 unresolved names (0.27%)
+!SESSION 2025-10-30 20:01:21.559 -----------------------------------------------
+eclipse.buildId=Version 1.19.0
+java.version=21.0.3
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_IN
+Command-line arguments:  -os win32 -ws win32 -arch x86_64
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 4 4 2025-10-30 20:01:49.187
+!MESSAGE CubeMX plugin appears to be active, Log4j initialization might be too late.
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 1 1 2025-10-30 20:01:49.193
+!MESSAGE Log4j2 initialized with config file C:\Users\aravi\STM32CubeIDE\dash\.metadata\.log4j2.xml
+
+!ENTRY com.st.stm32cube.ide.mcu.ide 1 1 2025-10-30 20:02:09.839
+!MESSAGE Started RMI Server, listening on port 41339
+!SESSION 2025-10-30 20:08:48.184 -----------------------------------------------
+eclipse.buildId=Version 1.19.0
+java.version=21.0.3
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_IN
+Command-line arguments:  -os win32 -ws win32 -arch x86_64
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 4 4 2025-10-30 20:09:10.263
+!MESSAGE CubeMX plugin appears to be active, Log4j initialization might be too late.
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 1 1 2025-10-30 20:09:10.265
+!MESSAGE Log4j2 initialized with config file C:\Users\aravi\STM32CubeIDE\dash\.metadata\.log4j2.xml
+
+!ENTRY com.st.stm32cube.ide.mcu.ide 1 1 2025-10-30 20:09:23.789
+!MESSAGE Started RMI Server, listening on port 41337
+!SESSION 2025-10-31 19:38:55.468 -----------------------------------------------
+eclipse.buildId=Version 1.19.0
+java.version=21.0.3
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_IN
+Command-line arguments:  -os win32 -ws win32 -arch x86_64
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 4 4 2025-10-31 19:39:24.398
+!MESSAGE CubeMX plugin appears to be active, Log4j initialization might be too late.
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 1 1 2025-10-31 19:39:24.403
+!MESSAGE Log4j2 initialized with config file C:\Users\aravi\STM32CubeIDE\dash\.metadata\.log4j2.xml
+
+!ENTRY com.st.stm32cube.ide.mcu.ide 1 1 2025-10-31 19:39:35.043
+!MESSAGE Started RMI Server, listening on port 41337

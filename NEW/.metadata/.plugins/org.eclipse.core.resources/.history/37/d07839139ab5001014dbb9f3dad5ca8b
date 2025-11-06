@@ -1,0 +1,81 @@
+#include <gui/screen1_screen/Screen1View.hpp>
+Screen1View::Screen1View()
+{
+
+}
+
+void Screen1View::setupScreen()
+{
+
+    Screen1ViewBase::setupScreen();
+    __background.invalidate();
+    		staticframe.invalidate();
+}
+void Screen1View::tearDownScreen()
+{
+    Screen1ViewBase::tearDownScreen();
+}
+void Screen1View::rpm(int data)
+{
+
+
+	Unicode::snprintf(rpmdataBuffer, RPMDATA_SIZE, "%s",data);
+	rpmdata.invalidate();
+	double speed=2*3.14*data*0.000236*0.06;
+	int sp=int(speed);
+	Unicode::snprintf(speeddataBuffer, SPEEDDATA_SIZE, "%s",sp);
+	speeddata.invalidate();
+	RPMindication.setValue(data);
+	RPMindication.invalidate();
+
+}
+void Screen1View::battery1(battery_t data)
+{
+	batteryicon1.invalidate();
+	Unicode::snprintf(battery1voltageBuffer, BATTERY2VOLTAGE_SIZE, "%s",data.voltage);
+	battery1voltage.invalidate();
+	Unicode::snprintf(battery1tempBuffer, BATTERY1VOLTAGE_SIZE, "%s",data.temp);
+	battery1temp.invalidate();
+
+}
+void Screen1View::battery2(battery_t data)
+{
+	batteryicon2.invalidate();
+	Unicode::snprintf(battery2voltageBuffer, BATTERY2VOLTAGE_SIZE, "%s",data.voltage);
+	battery2voltage.invalidate();
+		Unicode::snprintf(battery1tempBuffer, BATTERY1VOLTAGE_SIZE, "%s",data.temp);
+		battery2temp.invalidate();
+}
+void Screen1View::soc(int data)
+{
+	charging.invalidate();
+	SOCindication.setValue(data);
+	SOCindication.invalidate();
+	Unicode::snprintf(socpercentBuffer, SOCPERCENT_SIZE, "%s",data);
+	socpercent.invalidate();
+}
+void Screen1View::motor(motor_t data)
+{
+	motoricon.invalidate();
+	Unicode::snprintf(motorcurrrentBuffer, MOTORCURRRENT_SIZE, "%s",data.current);
+	motorcurrrent.invalidate();
+	Unicode::snprintf(motortempBuffer, MOTORTEMP_SIZE, "%s",data.temp);
+	motortemp.invalidate();
+}
+void Screen1View::target(target_t data)
+{
+	Unicode::snprintf(targetkmBuffer, TARGETKM_SIZE, "%s",data.range);
+	targetspeed.invalidate();
+	Unicode::snprintf(targetspeedBuffer, TARGETSPEED_SIZE, "%s",data.speed);
+	targetkm.invalidate();
+}
+void Screen1View::system(system_t data)
+{
+	Unicode::snprintf(timeBuffer, TIME_SIZE, "%s",data.time);
+	time.invalidate();
+	Unicode::snprintf(generaltempBuffer, GENERALTEMP_SIZE, "%s",data.temp);
+	generaltemp.invalidate();
+
+}
+
+

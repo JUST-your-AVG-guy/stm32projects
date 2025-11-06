@@ -1,0 +1,33 @@
+2025-10-23 00:09:31,422 [ERROR] RtosPanel:558 - Can not restore the selected Tab for FREERTOS(A reason can be that the tab is no more available.)
+2025-10-23 00:10:02,451 [INFO] TasksAndQueuesTab:757 - Dynamic
+2025-10-23 00:10:02,452 [WARN] TasksAndQueuesTab:763 - 128 128
+2025-10-23 00:10:02,452 [WARN] TasksAndQueuesTab:775 - max value is: 25000.0
+2025-10-23 00:10:02,452 [INFO] TasksAndQueuesTab:757 - Dynamic
+2025-10-23 00:10:02,452 [WARN] TasksAndQueuesTab:763 - 8192 128
+2025-10-23 00:10:02,453 [WARN] TasksAndQueuesTab:775 - max value is: 25000.0
+2025-10-23 00:11:13,036 [INFO] TasksAndQueuesTab:757 - Dynamic
+2025-10-23 00:11:13,037 [WARN] TasksAndQueuesTab:763 - 128 128
+2025-10-23 00:11:13,037 [WARN] TasksAndQueuesTab:775 - max value is: 25000.0
+2025-10-23 00:11:13,037 [INFO] TasksAndQueuesTab:757 - Dynamic
+2025-10-23 00:11:13,037 [WARN] TasksAndQueuesTab:763 - 8192 128
+2025-10-23 00:11:13,037 [WARN] TasksAndQueuesTab:775 - max value is: 25000.0
+2025-10-23 00:11:15,966 [INFO] TasksAndQueuesTab:757 - Dynamic
+2025-10-23 00:11:15,966 [WARN] TasksAndQueuesTab:763 - 128 128
+2025-10-23 00:11:15,966 [WARN] TasksAndQueuesTab:775 - max value is: 25000.0
+2025-10-23 00:11:15,966 [INFO] TasksAndQueuesTab:757 - Dynamic
+2025-10-23 00:11:15,966 [WARN] TasksAndQueuesTab:763 - 8192 128
+2025-10-23 00:11:15,966 [WARN] TasksAndQueuesTab:775 - max value is: 25000.0
+2025-10-23 00:11:23,216 [INFO] TasksAndQueuesTab:757 - Dynamic
+2025-10-23 00:11:23,216 [WARN] TasksAndQueuesTab:763 - 128 128
+2025-10-23 00:11:23,216 [WARN] TasksAndQueuesTab:775 - max value is: 25000.0
+2025-10-23 00:11:23,216 [INFO] TasksAndQueuesTab:757 - Dynamic
+2025-10-23 00:11:23,216 [WARN] TasksAndQueuesTab:763 - 8192 128
+2025-10-23 00:11:23,216 [WARN] TasksAndQueuesTab:775 - max value is: 25000.0
+2025-10-23 00:12:44,805 [INFO] EditThreadDialog:704 - RAM SIZE (in KB): 864
+2025-10-23 00:12:44,805 [INFO] EditThreadDialog:706 - RAM SIZE (in words): 221184
+2025-10-23 00:15:12,830 [INFO] TasksAndQueuesTab:757 - Dynamic
+2025-10-23 00:15:12,830 [WARN] TasksAndQueuesTab:763 - 128 128
+2025-10-23 00:15:12,831 [WARN] TasksAndQueuesTab:775 - max value is: 25000.0
+2025-10-23 00:15:12,831 [INFO] TasksAndQueuesTab:757 - Dynamic
+2025-10-23 00:15:12,831 [WARN] TasksAndQueuesTab:763 - 8192 128
+2025-10-23 00:15:12,831 [WARN] TasksAndQueuesTab:775 - max value is: 25000.0

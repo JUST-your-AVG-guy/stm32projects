@@ -1,0 +1,26 @@
+#include <gui/screen1_screen/Screen1View.hpp>
+#include <gui/screen1_screen/Screen1Presenter.hpp>
+#include <gui_generated/screen1_screen/Screen1ViewBase.hpp>
+
+Screen1Presenter::Screen1Presenter(Screen1View& v)
+    : view(v)
+{
+
+}
+
+void Screen1Presenter::activate()
+{
+
+}
+
+void Screen1Presenter::deactivate()
+{
+
+}
+void Screen1Presenter::uart_Data(char *data)
+{
+	textArea1.setWideTextAction(touchgfx::WIDE_TEXT_WORDWRAP);
+	Unicode::strncpy(textArea1Buffer,data,TEXTAREA1_SIZE);
+	textArea1.invalidate();
+
+}

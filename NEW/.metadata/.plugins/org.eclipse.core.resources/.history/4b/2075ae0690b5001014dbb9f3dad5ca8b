@@ -1,0 +1,56 @@
+#include <gui/screen1_screen/Screen1View.hpp>
+Screen1View::Screen1View()
+{
+
+}
+
+void Screen1View::setupScreen()
+{
+    Screen1ViewBase::setupScreen();
+}
+void Screen1View::tearDownScreen()
+{
+    Screen1ViewBase::tearDownScreen();
+}
+void Screen1View::rpm(int data)
+{
+	Unicode::snprintf(rpmdataBuffer, RPMDATA_SIZE, "%s",data);
+	double speed=2*3.14*data*0.000236*0.06;
+	int sp=int(speed);
+	Unicode::snprintf(speeddataBuffer, SPEEDDATA_SIZE, "%s",sp);
+	RPMindication.setValue(data);
+}
+void Screen1View::battery1(battery_t data)
+{
+	Unicode::snprintf(battery1voltageBuffer, BATTERY2VOLTAGE_SIZE, "%s",data.voltage);
+	Unicode::snprintf(battery1voltageBuffer, BATTERY1VOLTAGE_SIZE, "%s",data.temp);
+
+}
+void Screen1View::battery2(battery_t data)
+{
+	Unicode::snprintf(battery2voltageBuffer, BATTERY2VOLTAGE_SIZE, "%s",data.voltage);
+		Unicode::snprintf(battery2voltageBuffer, BATTERY1VOLTAGE_SIZE, "%s",data.temp);
+}
+void Screen1View::soc(int data)
+{
+	SOCindication.setValue(data);
+	Unicode::snprintf(socpercentBuffer, SOCPERCENT_SIZE, "%s",data);
+}
+void Screen1View::motor(motor_t data)
+{
+	Unicode::snprintf(motorcurrrentBuffer, MOTORCURRRENT_SIZE, "%s",data.current);
+	Unicode::snprintf(motortempBuffer, MOTORTEMP_SIZE, "%s",data.temp);
+}
+void Screen1View::target(target_t data)
+{
+	Unicode::snprintf(targetkmBuffer, TARGETKM_SIZE, "%s",data.range);
+	Unicode::snprintf(targetspeedBuffer, TARGETSPEED_SIZE, "%s",data.speed);
+}
+void Screen1View::system(system_t data)
+{
+	Unicode::snprintf(timeBuffer, TIME_SIZE, "%s",data.time);
+	Unicode::snprintf(generaltempBuffer, GENERALTEMP_SIZE, "%s",data.temp);
+
+}
+
+

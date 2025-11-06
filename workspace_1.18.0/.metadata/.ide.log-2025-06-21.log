@@ -1,0 +1,36 @@
+2025-06-22 00:30:37,214 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,452x184,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2025-06-22 00:30:56,158 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 627517904 Bytes (1073741824)
+2025-06-22 00:30:57,706 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 667890128 Bytes (1073741824)
+2025-06-22 00:30:57,838 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: NVIC
+2025-06-22 00:30:57,838 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: USART
+2025-06-22 00:30:57,838 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: USART
+2025-06-22 00:30:57,839 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: SYS
+2025-06-22 00:30:57,839 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: GPIO
+2025-06-22 00:30:57,839 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: ADC
+2025-06-22 00:30:57,839 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: RCC
+2025-06-22 00:30:57,840 [INFO] CodeGenerator:882 - code generatio: config db path: C:\ST\STM32CubeIDE_1.18.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.14.1.202504091515\\db\
+2025-06-22 00:30:57,888 [INFO] CodeEngine:263 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\ADC-polling\MXTmpFiles\license.tmp_save
+2025-06-22 00:30:58,082 [INFO] CodeEngine:287 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\ADC-polling\MXTmpFiles\license.tmp
+2025-06-22 00:30:58,105 [INFO] CodeEngine:263 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\ADC-polling\MXTmpFiles\gpio.tmp_save
+2025-06-22 00:30:58,230 [INFO] CodeEngine:287 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\ADC-polling\MXTmpFiles\gpio.tmp
+2025-06-22 00:30:58,335 [INFO] CodeEngine:263 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\ADC-polling\Core\Src\stm32f4xx_it.c_save
+2025-06-22 00:30:58,503 [INFO] CodeEngine:287 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\ADC-polling\Core\Src\stm32f4xx_it.c
+2025-06-22 00:30:58,507 [INFO] CodeEngine:263 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\ADC-polling\Core\Inc\stm32f4xx_it.h_save
+2025-06-22 00:30:58,579 [INFO] CodeEngine:287 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\ADC-polling\Core\Inc\stm32f4xx_it.h
+2025-06-22 00:30:58,588 [INFO] CodeEngine:263 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\ADC-polling\Core\Src\stm32f4xx_hal_msp.c_save
+2025-06-22 00:30:58,706 [INFO] CodeEngine:287 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\ADC-polling\Core\Src\stm32f4xx_hal_msp.c
+2025-06-22 00:30:58,710 [INFO] CodeEngine:263 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\ADC-polling\MXTmpFiles\system.tmp_save
+2025-06-22 00:30:58,756 [INFO] CodeEngine:287 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\ADC-polling\MXTmpFiles\system.tmp
+2025-06-22 00:30:58,764 [INFO] CodeEngine:319 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\ADC-polling\Core\Inc\stm32f4xx_hal_conf.h_save
+2025-06-22 00:30:58,815 [INFO] CodeEngine:343 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\ADC-polling\Core\Inc\stm32f4xx_hal_conf.h
+2025-06-22 00:30:58,835 [INFO] ApiDbMcu:508 - Load IP Config File for USART1
+2025-06-22 00:30:58,851 [INFO] CodeEngine:263 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\ADC-polling\Core\Inc\main.h_save
+2025-06-22 00:30:58,921 [INFO] CodeEngine:287 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\ADC-polling\Core\Inc\main.h
+2025-06-22 00:30:58,925 [INFO] CodeEngine:263 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\ADC-polling\Core\Src\main.c_save
+2025-06-22 00:30:59,012 [INFO] CodeEngine:287 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\ADC-polling\Core\Src\main.c
+2025-06-22 00:30:59,309 [INFO] ProjectBuilder:3324 - Time for Copy HAL[1] : 138mS.
+2025-06-22 00:30:59,313 [INFO] ProjectBuilder:4912 - Project Generator version: 4.6.0.1-B1
+2025-06-22 00:30:59,394 [INFO] ConfigFileManager:1590 - The Die is : DIE433
+2025-06-22 00:31:00,173 [INFO] ProjectBuilder:5191 - Time for Generating toolchain IDE Files: 859mS.
+2025-06-22 00:31:00,174 [INFO] ProjectBuilder:3181 - Time for Copy CMSIS : 1mS.
+2025-06-22 00:31:00,178 [INFO] ProjectBuilder:3181 - Time for Copy CMSIS : 0mS.

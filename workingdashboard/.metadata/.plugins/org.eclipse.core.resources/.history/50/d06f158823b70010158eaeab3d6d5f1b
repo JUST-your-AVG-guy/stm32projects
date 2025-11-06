@@ -1,0 +1,25 @@
+#include <gui/screen1_screen/Screen1View.hpp>
+
+Screen1View::Screen1View()
+{
+
+}
+
+void Screen1View::setupScreen()
+{
+    Screen1ViewBase::setupScreen();
+}
+
+void Screen1View::tearDownScreen()
+{
+    Screen1ViewBase::tearDownScreen();
+}
+void Screen1View::rpm(int data)
+{
+
+	Unicode::snprintf(textArea2Buffer, TEXTAREA2_SIZE, "%d", 20);
+	textArea2.resizeToCurrentTextWithAlignment();
+	textArea2.setX(239);
+	textArea2.invalidate();
+
+}

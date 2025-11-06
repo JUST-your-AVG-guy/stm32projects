@@ -1,0 +1,122 @@
+2025-09-28 00:05:22,641 [WARN] IP:2250 - ClockDivider not found: check if there is a RefParameter without a condition.
+2025-09-28 00:05:22,661 [WARN] IP:2250 - ClockDividerCCU not found: check if there is a RefParameter without a condition.
+2025-09-28 00:05:22,661 [WARN] IP:2250 - MinOscClkPeriodsCCU not found: check if there is a RefParameter without a condition.
+2025-09-28 00:05:22,661 [WARN] IP:2250 - TimeQuantaPerBitTimeCCU not found: check if there is a RefParameter without a condition.
+2025-09-28 00:05:22,661 [WARN] IP:2250 - WatchdogStartValueCCU not found: check if there is a RefParameter without a condition.
+2025-09-28 00:05:23,316 [WARN] IP:2250 - ClockDivider not found: check if there is a RefParameter without a condition.
+2025-09-28 00:05:23,317 [WARN] IP:2250 - ClockDividerCCU not found: check if there is a RefParameter without a condition.
+2025-09-28 00:05:23,317 [WARN] IP:2250 - MinOscClkPeriodsCCU not found: check if there is a RefParameter without a condition.
+2025-09-28 00:05:23,317 [WARN] IP:2250 - TimeQuantaPerBitTimeCCU not found: check if there is a RefParameter without a condition.
+2025-09-28 00:05:23,317 [WARN] IP:2250 - WatchdogStartValueCCU not found: check if there is a RefParameter without a condition.
+2025-09-28 00:05:23,783 [WARN] IP:2250 - ClockDivider not found: check if there is a RefParameter without a condition.
+2025-09-28 00:05:23,783 [WARN] IP:2250 - ClockDividerCCU not found: check if there is a RefParameter without a condition.
+2025-09-28 00:05:23,784 [WARN] IP:2250 - MinOscClkPeriodsCCU not found: check if there is a RefParameter without a condition.
+2025-09-28 00:05:23,784 [WARN] IP:2250 - TimeQuantaPerBitTimeCCU not found: check if there is a RefParameter without a condition.
+2025-09-28 00:05:23,784 [WARN] IP:2250 - WatchdogStartValueCCU not found: check if there is a RefParameter without a condition.
+2025-09-28 00:05:44,453 [WARN] IP:2250 - ClockDivider not found: check if there is a RefParameter without a condition.
+2025-09-28 00:05:44,454 [WARN] IP:2250 - ClockDividerCCU not found: check if there is a RefParameter without a condition.
+2025-09-28 00:05:44,455 [WARN] IP:2250 - MinOscClkPeriodsCCU not found: check if there is a RefParameter without a condition.
+2025-09-28 00:05:44,455 [WARN] IP:2250 - TimeQuantaPerBitTimeCCU not found: check if there is a RefParameter without a condition.
+2025-09-28 00:05:44,455 [WARN] IP:2250 - WatchdogStartValueCCU not found: check if there is a RefParameter without a condition.
+2025-09-28 00:05:44,817 [WARN] IP:2250 - ClockDivider not found: check if there is a RefParameter without a condition.
+2025-09-28 00:05:44,818 [WARN] IP:2250 - ClockDividerCCU not found: check if there is a RefParameter without a condition.
+2025-09-28 00:05:44,818 [WARN] IP:2250 - MinOscClkPeriodsCCU not found: check if there is a RefParameter without a condition.
+2025-09-28 00:05:44,818 [WARN] IP:2250 - TimeQuantaPerBitTimeCCU not found: check if there is a RefParameter without a condition.
+2025-09-28 00:05:44,818 [WARN] IP:2250 - WatchdogStartValueCCU not found: check if there is a RefParameter without a condition.
+2025-09-28 00:05:45,204 [WARN] IP:2250 - ClockDivider not found: check if there is a RefParameter without a condition.
+2025-09-28 00:05:45,205 [WARN] IP:2250 - ClockDividerCCU not found: check if there is a RefParameter without a condition.
+2025-09-28 00:05:45,206 [WARN] IP:2250 - MinOscClkPeriodsCCU not found: check if there is a RefParameter without a condition.
+2025-09-28 00:05:45,206 [WARN] IP:2250 - TimeQuantaPerBitTimeCCU not found: check if there is a RefParameter without a condition.
+2025-09-28 00:05:45,206 [WARN] IP:2250 - WatchdogStartValueCCU not found: check if there is a RefParameter without a condition.
+2025-09-28 00:06:56,191 [WARN] IP:2250 - ClockDivider not found: check if there is a RefParameter without a condition.
+2025-09-28 00:06:56,191 [WARN] IP:2250 - ClockDividerCCU not found: check if there is a RefParameter without a condition.
+2025-09-28 00:06:56,192 [WARN] IP:2250 - MinOscClkPeriodsCCU not found: check if there is a RefParameter without a condition.
+2025-09-28 00:06:56,192 [WARN] IP:2250 - TimeQuantaPerBitTimeCCU not found: check if there is a RefParameter without a condition.
+2025-09-28 00:06:56,192 [WARN] IP:2250 - WatchdogStartValueCCU not found: check if there is a RefParameter without a condition.
+2025-09-28 00:06:56,529 [WARN] IP:2250 - ClockDivider not found: check if there is a RefParameter without a condition.
+2025-09-28 00:06:56,529 [WARN] IP:2250 - ClockDividerCCU not found: check if there is a RefParameter without a condition.
+2025-09-28 00:06:56,529 [WARN] IP:2250 - MinOscClkPeriodsCCU not found: check if there is a RefParameter without a condition.
+2025-09-28 00:06:56,530 [WARN] IP:2250 - TimeQuantaPerBitTimeCCU not found: check if there is a RefParameter without a condition.
+2025-09-28 00:06:56,531 [WARN] IP:2250 - WatchdogStartValueCCU not found: check if there is a RefParameter without a condition.
+2025-09-28 00:06:56,890 [WARN] IP:2250 - ClockDivider not found: check if there is a RefParameter without a condition.
+2025-09-28 00:06:56,890 [WARN] IP:2250 - ClockDividerCCU not found: check if there is a RefParameter without a condition.
+2025-09-28 00:06:56,891 [WARN] IP:2250 - MinOscClkPeriodsCCU not found: check if there is a RefParameter without a condition.
+2025-09-28 00:06:56,891 [WARN] IP:2250 - TimeQuantaPerBitTimeCCU not found: check if there is a RefParameter without a condition.
+2025-09-28 00:06:56,891 [WARN] IP:2250 - WatchdogStartValueCCU not found: check if there is a RefParameter without a condition.
+2025-09-28 00:09:56,830 [WARN] IP:2250 - ClockDivider not found: check if there is a RefParameter without a condition.
+2025-09-28 00:09:56,830 [WARN] IP:2250 - ClockDividerCCU not found: check if there is a RefParameter without a condition.
+2025-09-28 00:09:56,831 [WARN] IP:2250 - MinOscClkPeriodsCCU not found: check if there is a RefParameter without a condition.
+2025-09-28 00:09:56,831 [WARN] IP:2250 - TimeQuantaPerBitTimeCCU not found: check if there is a RefParameter without a condition.
+2025-09-28 00:09:56,831 [WARN] IP:2250 - WatchdogStartValueCCU not found: check if there is a RefParameter without a condition.
+2025-09-28 00:09:57,749 [WARN] IP:2250 - ClockDivider not found: check if there is a RefParameter without a condition.
+2025-09-28 00:09:57,750 [WARN] IP:2250 - ClockDividerCCU not found: check if there is a RefParameter without a condition.
+2025-09-28 00:09:57,750 [WARN] IP:2250 - MinOscClkPeriodsCCU not found: check if there is a RefParameter without a condition.
+2025-09-28 00:09:57,750 [WARN] IP:2250 - TimeQuantaPerBitTimeCCU not found: check if there is a RefParameter without a condition.
+2025-09-28 00:09:57,751 [WARN] IP:2250 - WatchdogStartValueCCU not found: check if there is a RefParameter without a condition.
+2025-09-28 00:09:58,343 [WARN] IP:2250 - ClockDivider not found: check if there is a RefParameter without a condition.
+2025-09-28 00:09:58,344 [WARN] IP:2250 - ClockDividerCCU not found: check if there is a RefParameter without a condition.
+2025-09-28 00:09:58,344 [WARN] IP:2250 - MinOscClkPeriodsCCU not found: check if there is a RefParameter without a condition.
+2025-09-28 00:09:58,345 [WARN] IP:2250 - TimeQuantaPerBitTimeCCU not found: check if there is a RefParameter without a condition.
+2025-09-28 00:09:58,345 [WARN] IP:2250 - WatchdogStartValueCCU not found: check if there is a RefParameter without a condition.
+2025-09-28 00:11:03,786 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 664287040 Bytes (1073741824)
+2025-09-28 00:11:06,046 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 911063512 Bytes (1073741824)
+2025-09-28 00:11:08,260 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 896294320 Bytes (1073741824)
+2025-09-28 00:11:09,098 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: SPI
+2025-09-28 00:11:09,098 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: LTDC
+2025-09-28 00:11:09,098 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: RCC
+2025-09-28 00:11:09,098 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: RTC
+2025-09-28 00:11:09,098 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: USART
+2025-09-28 00:11:09,099 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: FDCAN
+2025-09-28 00:11:09,099 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: MEMORYMAP
+2025-09-28 00:11:09,099 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: ADC
+2025-09-28 00:11:09,099 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: SYS
+2025-09-28 00:11:09,099 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: ADC
+2025-09-28 00:11:09,099 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: ADC
+2025-09-28 00:11:09,099 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: NVIC
+2025-09-28 00:11:09,099 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: DEBUG
+2025-09-28 00:11:09,100 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: GPIO
+2025-09-28 00:11:09,102 [INFO] CodeGenerator:892 - code generatio: config db path: C:\ST\STM32CubeIDE_1.18.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.15.0.202507011659\\db\
+2025-09-28 00:11:09,125 [WARN] IP:2250 - ClockDivider not found: check if there is a RefParameter without a condition.
+2025-09-28 00:11:09,125 [WARN] IP:2250 - ClockDividerCCU not found: check if there is a RefParameter without a condition.
+2025-09-28 00:11:09,126 [WARN] IP:2250 - MinOscClkPeriodsCCU not found: check if there is a RefParameter without a condition.
+2025-09-28 00:11:09,126 [WARN] IP:2250 - TimeQuantaPerBitTimeCCU not found: check if there is a RefParameter without a condition.
+2025-09-28 00:11:09,126 [WARN] IP:2250 - WatchdogStartValueCCU not found: check if there is a RefParameter without a condition.
+2025-09-28 00:11:09,649 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\H7\uart\MXTmpFiles\license.tmp_save
+2025-09-28 00:11:09,923 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\H7\uart\MXTmpFiles\license.tmp
+2025-09-28 00:11:10,327 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\H7\uart\MXTmpFiles\gpio.tmp_save
+2025-09-28 00:11:10,502 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\H7\uart\MXTmpFiles\gpio.tmp
+2025-09-28 00:11:12,080 [WARN] IPConfigManager:103 - WARNING: Missing Config File for DEBUG ip!!
+2025-09-28 00:11:13,273 [WARN] IPConfigManager:103 - WARNING: Missing Config File for MEMORYMAP ip!!
+2025-09-28 00:11:15,137 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\H7\uart\MXTmpFiles\cortex.tmp_save
+2025-09-28 00:11:15,237 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\H7\uart\MXTmpFiles\cortex.tmp
+2025-09-28 00:11:15,262 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\H7\uart\Core\Src\stm32h7xx_it.c_save
+2025-09-28 00:11:15,443 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\H7\uart\Core\Src\stm32h7xx_it.c
+2025-09-28 00:11:15,455 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\H7\uart\Core\Inc\stm32h7xx_it.h_save
+2025-09-28 00:11:15,528 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\H7\uart\Core\Inc\stm32h7xx_it.h
+2025-09-28 00:11:16,130 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\H7\uart\Core\Src\stm32h7xx_hal_msp.c_save
+2025-09-28 00:11:16,277 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\H7\uart\Core\Src\stm32h7xx_hal_msp.c
+2025-09-28 00:11:16,287 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\H7\uart\MXTmpFiles\system.tmp_save
+2025-09-28 00:11:16,349 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\H7\uart\MXTmpFiles\system.tmp
+2025-09-28 00:11:16,372 [INFO] CodeEngine:321 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\H7\uart\Core\Inc\stm32h7xx_hal_conf.h_save
+2025-09-28 00:11:16,452 [INFO] CodeEngine:345 - Generated code: C:\Users\aravi\STM32CubeIDE\H7\uart\Core\Inc\stm32h7xx_hal_conf.h
+2025-09-28 00:11:16,504 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\H7\uart\Core\Inc\main.h_save
+2025-09-28 00:11:16,642 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\H7\uart\Core\Inc\main.h
+2025-09-28 00:11:16,651 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\H7\uart\Core\Src\main.c_save
+2025-09-28 00:11:16,844 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\H7\uart\Core\Src\main.c
+2025-09-28 00:11:17,340 [INFO] ProjectBuilder:3606 - Time for Copy HAL[1] : 253mS.
+2025-09-28 00:11:17,346 [INFO] ProjectBuilder:5216 - Project Generator version: 4.7.0-B52
+2025-09-28 00:11:17,455 [INFO] ConfigFileManager:1595 - The Die is : DIE450
+2025-09-28 00:11:18,951 [INFO] ProjectBuilder:5496 - Time for Generating toolchain IDE Files: 1606mS.
+2025-09-28 00:11:18,952 [INFO] ProjectBuilder:3463 - Time for Copy CMSIS : 0mS.
+2025-09-28 00:11:18,954 [INFO] ProjectBuilder:3463 - Time for Copy CMSIS : 0mS.
+2025-09-28 00:14:24,748 [INFO] MainUpdater:2872 - connection check result : 10
+2025-09-28 00:14:24,959 [INFO] McuFinderGlobals:76 - Set McuFinderConnectedMode to true
+2025-09-28 00:14:24,964 [INFO] MultiScanPanel:200 - Auto-refresh data requested => check proxy status ongoing
+2025-09-28 00:14:24,964 [INFO] FinderPluginLoader:96 - Searching for filters in installed packs
+2025-09-28 00:14:27,647 [INFO] LoadUrlFilesThread:185 - End of LoadServerUrlFiles without Thread
+2025-09-28 00:14:27,648 [INFO] DetailPanel:341 - Set advertising image to C:/Users/aravi/STM32Cube/Repository/\en.2400x1350px.jpeg
+2025-09-28 00:15:10,197 [INFO] McuFinderGlobals:76 - Set McuFinderConnectedMode to true
+2025-09-28 00:15:10,204 [INFO] ApiDb:448 - Save user favorites file C:\Users\aravi/.stm32cubeide/favorites.mcus.txt: 0 item(s)
+2025-09-28 00:15:10,205 [INFO] ApiDb:452 - User favorites MCUs=[]
+2025-09-28 00:19:48,394 [INFO] MainUpdater:2872 - connection check result : 10
+2025-09-28 00:19:48,395 [INFO] MainUpdater:2872 - connection check result : 10

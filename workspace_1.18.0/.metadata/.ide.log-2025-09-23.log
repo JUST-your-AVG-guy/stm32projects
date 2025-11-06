@@ -1,0 +1,361 @@
+2025-09-23 00:20:25,496 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] Nominal 
+2025-09-23 00:20:25,600 [WARN] IP:2250 - MessageRAMOffset not found: check if there is a RefParameter without a condition.
+2025-09-23 00:20:25,601 [WARN] IP:2250 - RxFifo0ElmtsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:20:25,601 [WARN] IP:2250 - RxFifo0ElmtSize not found: check if there is a RefParameter without a condition.
+2025-09-23 00:20:25,601 [WARN] IP:2250 - RxFifo1ElmtsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:20:25,601 [WARN] IP:2250 - RxFifo1ElmtSize not found: check if there is a RefParameter without a condition.
+2025-09-23 00:20:25,601 [WARN] IP:2250 - RxBuffersNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:20:25,601 [WARN] IP:2250 - RxBufferSize not found: check if there is a RefParameter without a condition.
+2025-09-23 00:20:25,601 [WARN] IP:2250 - TxEventsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:20:25,601 [WARN] IP:2250 - TxBuffersNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:20:25,601 [WARN] IP:2250 - TxFifoQueueElmtsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:20:25,601 [WARN] IP:2250 - TxElmtSize not found: check if there is a RefParameter without a condition.
+2025-09-23 00:20:25,601 [WARN] IP:2250 - ClockCalibrationCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:20:25,601 [WARN] IP:2250 - ClockDividerCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:20:25,602 [WARN] IP:2250 - MinOscClkPeriodsCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:20:25,602 [WARN] IP:2250 - TimeQuantaPerBitTimeCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:20:25,602 [WARN] IP:2250 - WatchdogStartValueCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:20:25,658 [INFO] Can:71 - Can Add PropertyChangeListener com.st.microxplorer.plugins.ip.can.Can@37679db9
+2025-09-23 00:20:25,683 [WARN] IP:2250 - MessageRAMOffset not found: check if there is a RefParameter without a condition.
+2025-09-23 00:20:25,684 [WARN] IP:2250 - RxFifo0ElmtsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:20:25,684 [WARN] IP:2250 - RxFifo0ElmtSize not found: check if there is a RefParameter without a condition.
+2025-09-23 00:20:25,684 [WARN] IP:2250 - RxFifo1ElmtsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:20:25,684 [WARN] IP:2250 - RxFifo1ElmtSize not found: check if there is a RefParameter without a condition.
+2025-09-23 00:20:25,684 [WARN] IP:2250 - RxBuffersNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:20:25,685 [WARN] IP:2250 - RxBufferSize not found: check if there is a RefParameter without a condition.
+2025-09-23 00:20:25,685 [WARN] IP:2250 - TxEventsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:20:25,685 [WARN] IP:2250 - TxBuffersNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:20:25,686 [WARN] IP:2250 - TxFifoQueueElmtsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:20:25,686 [WARN] IP:2250 - TxElmtSize not found: check if there is a RefParameter without a condition.
+2025-09-23 00:20:25,686 [WARN] IP:2250 - ClockCalibrationCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:20:25,686 [WARN] IP:2250 - ClockDividerCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:20:25,686 [WARN] IP:2250 - MinOscClkPeriodsCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:20:25,687 [WARN] IP:2250 - TimeQuantaPerBitTimeCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:20:25,687 [WARN] IP:2250 - WatchdogStartValueCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:24,010 [WARN] IP:2250 - MessageRAMOffset not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:24,011 [WARN] IP:2250 - RxFifo0ElmtsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:24,011 [WARN] IP:2250 - RxFifo0ElmtSize not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:24,011 [WARN] IP:2250 - RxFifo1ElmtsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:24,011 [WARN] IP:2250 - RxFifo1ElmtSize not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:24,011 [WARN] IP:2250 - RxBuffersNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:24,011 [WARN] IP:2250 - RxBufferSize not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:24,011 [WARN] IP:2250 - TxEventsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:24,011 [WARN] IP:2250 - TxBuffersNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:24,012 [WARN] IP:2250 - TxFifoQueueElmtsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:24,012 [WARN] IP:2250 - TxElmtSize not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:24,012 [WARN] IP:2250 - ClockCalibrationCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:24,012 [WARN] IP:2250 - ClockDividerCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:24,012 [WARN] IP:2250 - MinOscClkPeriodsCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:24,012 [WARN] IP:2250 - TimeQuantaPerBitTimeCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:24,012 [WARN] IP:2250 - WatchdogStartValueCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:24,681 [WARN] IP:2250 - MessageRAMOffset not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:24,682 [WARN] IP:2250 - RxFifo0ElmtsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:24,682 [WARN] IP:2250 - RxFifo0ElmtSize not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:24,683 [WARN] IP:2250 - RxFifo1ElmtsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:24,683 [WARN] IP:2250 - RxFifo1ElmtSize not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:24,683 [WARN] IP:2250 - RxBuffersNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:24,683 [WARN] IP:2250 - RxBufferSize not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:24,683 [WARN] IP:2250 - TxEventsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:24,683 [WARN] IP:2250 - TxBuffersNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:24,683 [WARN] IP:2250 - TxFifoQueueElmtsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:24,684 [WARN] IP:2250 - TxElmtSize not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:24,684 [WARN] IP:2250 - ClockCalibrationCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:24,684 [WARN] IP:2250 - ClockDividerCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:24,684 [WARN] IP:2250 - MinOscClkPeriodsCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:24,686 [WARN] IP:2250 - TimeQuantaPerBitTimeCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:24,686 [WARN] IP:2250 - WatchdogStartValueCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:32,392 [WARN] IP:2250 - MessageRAMOffset not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:32,393 [WARN] IP:2250 - RxFifo0ElmtsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:32,393 [WARN] IP:2250 - RxFifo0ElmtSize not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:32,393 [WARN] IP:2250 - RxFifo1ElmtsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:32,393 [WARN] IP:2250 - RxFifo1ElmtSize not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:32,393 [WARN] IP:2250 - RxBuffersNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:32,393 [WARN] IP:2250 - RxBufferSize not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:32,393 [WARN] IP:2250 - TxEventsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:32,393 [WARN] IP:2250 - TxBuffersNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:32,393 [WARN] IP:2250 - TxFifoQueueElmtsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:32,393 [WARN] IP:2250 - TxElmtSize not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:32,393 [WARN] IP:2250 - ClockCalibrationCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:32,393 [WARN] IP:2250 - ClockDividerCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:32,393 [WARN] IP:2250 - MinOscClkPeriodsCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:32,393 [WARN] IP:2250 - TimeQuantaPerBitTimeCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:32,393 [WARN] IP:2250 - WatchdogStartValueCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:32,529 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2025-09-23 00:22:32,698 [WARN] IP:2250 - MessageRAMOffset not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:32,699 [WARN] IP:2250 - RxFifo0ElmtsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:32,699 [WARN] IP:2250 - RxFifo0ElmtSize not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:32,699 [WARN] IP:2250 - RxFifo1ElmtsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:32,699 [WARN] IP:2250 - RxFifo1ElmtSize not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:32,699 [WARN] IP:2250 - RxBuffersNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:32,699 [WARN] IP:2250 - RxBufferSize not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:32,699 [WARN] IP:2250 - TxEventsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:32,699 [WARN] IP:2250 - TxBuffersNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:32,700 [WARN] IP:2250 - TxFifoQueueElmtsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:32,700 [WARN] IP:2250 - TxElmtSize not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:32,700 [WARN] IP:2250 - ClockCalibrationCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:32,700 [WARN] IP:2250 - ClockDividerCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:32,700 [WARN] IP:2250 - MinOscClkPeriodsCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:32,701 [WARN] IP:2250 - TimeQuantaPerBitTimeCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:32,701 [WARN] IP:2250 - WatchdogStartValueCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:32,742 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2025-09-23 00:22:37,809 [WARN] IP:2250 - MessageRAMOffset not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:37,809 [WARN] IP:2250 - RxFifo0ElmtsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:37,809 [WARN] IP:2250 - RxFifo0ElmtSize not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:37,809 [WARN] IP:2250 - RxFifo1ElmtsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:37,809 [WARN] IP:2250 - RxFifo1ElmtSize not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:37,809 [WARN] IP:2250 - RxBuffersNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:37,809 [WARN] IP:2250 - RxBufferSize not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:37,809 [WARN] IP:2250 - TxEventsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:37,809 [WARN] IP:2250 - TxBuffersNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:37,809 [WARN] IP:2250 - TxFifoQueueElmtsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:37,809 [WARN] IP:2250 - TxElmtSize not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:37,809 [WARN] IP:2250 - ClockCalibrationCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:37,809 [WARN] IP:2250 - ClockDividerCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:37,809 [WARN] IP:2250 - MinOscClkPeriodsCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:37,809 [WARN] IP:2250 - TimeQuantaPerBitTimeCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:37,809 [WARN] IP:2250 - WatchdogStartValueCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:37,895 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2025-09-23 00:22:38,035 [WARN] IP:2250 - MessageRAMOffset not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:38,036 [WARN] IP:2250 - RxFifo0ElmtsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:38,036 [WARN] IP:2250 - RxFifo0ElmtSize not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:38,036 [WARN] IP:2250 - RxFifo1ElmtsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:38,036 [WARN] IP:2250 - RxFifo1ElmtSize not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:38,036 [WARN] IP:2250 - RxBuffersNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:38,036 [WARN] IP:2250 - RxBufferSize not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:38,036 [WARN] IP:2250 - TxEventsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:38,036 [WARN] IP:2250 - TxBuffersNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:38,036 [WARN] IP:2250 - TxFifoQueueElmtsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:38,036 [WARN] IP:2250 - TxElmtSize not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:38,036 [WARN] IP:2250 - ClockCalibrationCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:38,036 [WARN] IP:2250 - ClockDividerCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:38,037 [WARN] IP:2250 - MinOscClkPeriodsCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:38,037 [WARN] IP:2250 - TimeQuantaPerBitTimeCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:38,037 [WARN] IP:2250 - WatchdogStartValueCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:38,072 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2025-09-23 00:22:46,859 [WARN] IP:2250 - MessageRAMOffset not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:46,859 [WARN] IP:2250 - RxFifo0ElmtsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:46,859 [WARN] IP:2250 - RxFifo0ElmtSize not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:46,859 [WARN] IP:2250 - RxFifo1ElmtsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:46,859 [WARN] IP:2250 - RxFifo1ElmtSize not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:46,859 [WARN] IP:2250 - RxBuffersNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:46,860 [WARN] IP:2250 - RxBufferSize not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:46,860 [WARN] IP:2250 - TxEventsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:46,860 [WARN] IP:2250 - TxBuffersNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:46,860 [WARN] IP:2250 - TxFifoQueueElmtsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:46,860 [WARN] IP:2250 - TxElmtSize not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:46,860 [WARN] IP:2250 - ClockCalibrationCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:46,860 [WARN] IP:2250 - ClockDividerCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:46,860 [WARN] IP:2250 - MinOscClkPeriodsCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:46,860 [WARN] IP:2250 - TimeQuantaPerBitTimeCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:46,860 [WARN] IP:2250 - WatchdogStartValueCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:46,906 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2025-09-23 00:22:47,013 [WARN] IP:2250 - MessageRAMOffset not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:47,014 [WARN] IP:2250 - RxFifo0ElmtsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:47,014 [WARN] IP:2250 - RxFifo0ElmtSize not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:47,014 [WARN] IP:2250 - RxFifo1ElmtsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:47,014 [WARN] IP:2250 - RxFifo1ElmtSize not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:47,014 [WARN] IP:2250 - RxBuffersNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:47,014 [WARN] IP:2250 - RxBufferSize not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:47,014 [WARN] IP:2250 - TxEventsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:47,014 [WARN] IP:2250 - TxBuffersNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:47,014 [WARN] IP:2250 - TxFifoQueueElmtsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:47,014 [WARN] IP:2250 - TxElmtSize not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:47,014 [WARN] IP:2250 - ClockCalibrationCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:47,014 [WARN] IP:2250 - ClockDividerCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:47,014 [WARN] IP:2250 - MinOscClkPeriodsCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:47,014 [WARN] IP:2250 - TimeQuantaPerBitTimeCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:47,014 [WARN] IP:2250 - WatchdogStartValueCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:22:47,107 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2025-09-23 00:27:39,796 [WARN] IP:2250 - MessageRAMOffset not found: check if there is a RefParameter without a condition.
+2025-09-23 00:27:39,796 [WARN] IP:2250 - RxFifo0ElmtsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:27:39,796 [WARN] IP:2250 - RxFifo0ElmtSize not found: check if there is a RefParameter without a condition.
+2025-09-23 00:27:39,796 [WARN] IP:2250 - RxFifo1ElmtsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:27:39,796 [WARN] IP:2250 - RxFifo1ElmtSize not found: check if there is a RefParameter without a condition.
+2025-09-23 00:27:39,796 [WARN] IP:2250 - RxBuffersNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:27:39,796 [WARN] IP:2250 - RxBufferSize not found: check if there is a RefParameter without a condition.
+2025-09-23 00:27:39,796 [WARN] IP:2250 - TxEventsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:27:39,796 [WARN] IP:2250 - TxBuffersNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:27:39,796 [WARN] IP:2250 - TxFifoQueueElmtsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:27:39,796 [WARN] IP:2250 - TxElmtSize not found: check if there is a RefParameter without a condition.
+2025-09-23 00:27:39,796 [WARN] IP:2250 - ClockCalibrationCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:27:39,796 [WARN] IP:2250 - ClockDividerCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:27:39,796 [WARN] IP:2250 - MinOscClkPeriodsCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:27:39,796 [WARN] IP:2250 - TimeQuantaPerBitTimeCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:27:39,797 [WARN] IP:2250 - WatchdogStartValueCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:27:39,842 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2025-09-23 00:27:39,963 [WARN] IP:2250 - MessageRAMOffset not found: check if there is a RefParameter without a condition.
+2025-09-23 00:27:39,963 [WARN] IP:2250 - RxFifo0ElmtsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:27:39,963 [WARN] IP:2250 - RxFifo0ElmtSize not found: check if there is a RefParameter without a condition.
+2025-09-23 00:27:39,964 [WARN] IP:2250 - RxFifo1ElmtsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:27:39,964 [WARN] IP:2250 - RxFifo1ElmtSize not found: check if there is a RefParameter without a condition.
+2025-09-23 00:27:39,964 [WARN] IP:2250 - RxBuffersNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:27:39,964 [WARN] IP:2250 - RxBufferSize not found: check if there is a RefParameter without a condition.
+2025-09-23 00:27:39,964 [WARN] IP:2250 - TxEventsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:27:39,964 [WARN] IP:2250 - TxBuffersNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:27:39,964 [WARN] IP:2250 - TxFifoQueueElmtsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:27:39,964 [WARN] IP:2250 - TxElmtSize not found: check if there is a RefParameter without a condition.
+2025-09-23 00:27:39,964 [WARN] IP:2250 - ClockCalibrationCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:27:39,964 [WARN] IP:2250 - ClockDividerCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:27:39,964 [WARN] IP:2250 - MinOscClkPeriodsCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:27:39,964 [WARN] IP:2250 - TimeQuantaPerBitTimeCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:27:39,964 [WARN] IP:2250 - WatchdogStartValueCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:27:40,039 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2025-09-23 00:27:54,541 [WARN] IP:2250 - MessageRAMOffset not found: check if there is a RefParameter without a condition.
+2025-09-23 00:27:54,541 [WARN] IP:2250 - RxFifo0ElmtsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:27:54,541 [WARN] IP:2250 - RxFifo0ElmtSize not found: check if there is a RefParameter without a condition.
+2025-09-23 00:27:54,541 [WARN] IP:2250 - RxFifo1ElmtsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:27:54,541 [WARN] IP:2250 - RxFifo1ElmtSize not found: check if there is a RefParameter without a condition.
+2025-09-23 00:27:54,541 [WARN] IP:2250 - RxBuffersNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:27:54,541 [WARN] IP:2250 - RxBufferSize not found: check if there is a RefParameter without a condition.
+2025-09-23 00:27:54,541 [WARN] IP:2250 - TxEventsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:27:54,541 [WARN] IP:2250 - TxBuffersNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:27:54,541 [WARN] IP:2250 - TxFifoQueueElmtsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:27:54,542 [WARN] IP:2250 - TxElmtSize not found: check if there is a RefParameter without a condition.
+2025-09-23 00:27:54,542 [WARN] IP:2250 - ClockCalibrationCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:27:54,542 [WARN] IP:2250 - ClockDividerCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:27:54,542 [WARN] IP:2250 - MinOscClkPeriodsCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:27:54,542 [WARN] IP:2250 - TimeQuantaPerBitTimeCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:27:54,542 [WARN] IP:2250 - WatchdogStartValueCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:27:54,621 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2025-09-23 00:27:54,728 [WARN] IP:2250 - MessageRAMOffset not found: check if there is a RefParameter without a condition.
+2025-09-23 00:27:54,729 [WARN] IP:2250 - RxFifo0ElmtsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:27:54,729 [WARN] IP:2250 - RxFifo0ElmtSize not found: check if there is a RefParameter without a condition.
+2025-09-23 00:27:54,729 [WARN] IP:2250 - RxFifo1ElmtsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:27:54,729 [WARN] IP:2250 - RxFifo1ElmtSize not found: check if there is a RefParameter without a condition.
+2025-09-23 00:27:54,729 [WARN] IP:2250 - RxBuffersNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:27:54,729 [WARN] IP:2250 - RxBufferSize not found: check if there is a RefParameter without a condition.
+2025-09-23 00:27:54,729 [WARN] IP:2250 - TxEventsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:27:54,729 [WARN] IP:2250 - TxBuffersNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:27:54,729 [WARN] IP:2250 - TxFifoQueueElmtsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:27:54,729 [WARN] IP:2250 - TxElmtSize not found: check if there is a RefParameter without a condition.
+2025-09-23 00:27:54,729 [WARN] IP:2250 - ClockCalibrationCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:27:54,729 [WARN] IP:2250 - ClockDividerCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:27:54,729 [WARN] IP:2250 - MinOscClkPeriodsCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:27:54,729 [WARN] IP:2250 - TimeQuantaPerBitTimeCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:27:54,729 [WARN] IP:2250 - WatchdogStartValueCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:27:54,756 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2025-09-23 00:28:05,696 [WARN] IP:2250 - MessageRAMOffset not found: check if there is a RefParameter without a condition.
+2025-09-23 00:28:05,696 [WARN] IP:2250 - RxFifo0ElmtsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:28:05,697 [WARN] IP:2250 - RxFifo0ElmtSize not found: check if there is a RefParameter without a condition.
+2025-09-23 00:28:05,697 [WARN] IP:2250 - RxFifo1ElmtsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:28:05,697 [WARN] IP:2250 - RxFifo1ElmtSize not found: check if there is a RefParameter without a condition.
+2025-09-23 00:28:05,697 [WARN] IP:2250 - RxBuffersNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:28:05,697 [WARN] IP:2250 - RxBufferSize not found: check if there is a RefParameter without a condition.
+2025-09-23 00:28:05,697 [WARN] IP:2250 - TxEventsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:28:05,697 [WARN] IP:2250 - TxBuffersNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:28:05,697 [WARN] IP:2250 - TxFifoQueueElmtsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:28:05,697 [WARN] IP:2250 - TxElmtSize not found: check if there is a RefParameter without a condition.
+2025-09-23 00:28:05,697 [WARN] IP:2250 - ClockCalibrationCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:28:05,697 [WARN] IP:2250 - ClockDividerCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:28:05,697 [WARN] IP:2250 - MinOscClkPeriodsCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:28:05,697 [WARN] IP:2250 - TimeQuantaPerBitTimeCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:28:05,697 [WARN] IP:2250 - WatchdogStartValueCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:28:05,745 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2025-09-23 00:28:05,840 [WARN] IP:2250 - MessageRAMOffset not found: check if there is a RefParameter without a condition.
+2025-09-23 00:28:05,840 [WARN] IP:2250 - RxFifo0ElmtsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:28:05,840 [WARN] IP:2250 - RxFifo0ElmtSize not found: check if there is a RefParameter without a condition.
+2025-09-23 00:28:05,840 [WARN] IP:2250 - RxFifo1ElmtsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:28:05,841 [WARN] IP:2250 - RxFifo1ElmtSize not found: check if there is a RefParameter without a condition.
+2025-09-23 00:28:05,841 [WARN] IP:2250 - RxBuffersNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:28:05,841 [WARN] IP:2250 - RxBufferSize not found: check if there is a RefParameter without a condition.
+2025-09-23 00:28:05,841 [WARN] IP:2250 - TxEventsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:28:05,841 [WARN] IP:2250 - TxBuffersNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:28:05,841 [WARN] IP:2250 - TxFifoQueueElmtsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:28:05,841 [WARN] IP:2250 - TxElmtSize not found: check if there is a RefParameter without a condition.
+2025-09-23 00:28:05,841 [WARN] IP:2250 - ClockCalibrationCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:28:05,841 [WARN] IP:2250 - ClockDividerCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:28:05,841 [WARN] IP:2250 - MinOscClkPeriodsCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:28:05,841 [WARN] IP:2250 - TimeQuantaPerBitTimeCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:28:05,841 [WARN] IP:2250 - WatchdogStartValueCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:28:05,863 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2025-09-23 00:28:30,176 [WARN] IP:2250 - MessageRAMOffset not found: check if there is a RefParameter without a condition.
+2025-09-23 00:28:30,176 [WARN] IP:2250 - RxFifo0ElmtsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:28:30,176 [WARN] IP:2250 - RxFifo0ElmtSize not found: check if there is a RefParameter without a condition.
+2025-09-23 00:28:30,176 [WARN] IP:2250 - RxFifo1ElmtsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:28:30,176 [WARN] IP:2250 - RxFifo1ElmtSize not found: check if there is a RefParameter without a condition.
+2025-09-23 00:28:30,176 [WARN] IP:2250 - RxBuffersNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:28:30,176 [WARN] IP:2250 - RxBufferSize not found: check if there is a RefParameter without a condition.
+2025-09-23 00:28:30,176 [WARN] IP:2250 - TxEventsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:28:30,176 [WARN] IP:2250 - TxBuffersNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:28:30,176 [WARN] IP:2250 - TxFifoQueueElmtsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 00:28:30,176 [WARN] IP:2250 - TxElmtSize not found: check if there is a RefParameter without a condition.
+2025-09-23 00:28:30,177 [WARN] IP:2250 - ClockCalibrationCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:28:30,177 [WARN] IP:2250 - ClockDividerCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:28:30,177 [WARN] IP:2250 - MinOscClkPeriodsCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:28:30,177 [WARN] IP:2250 - TimeQuantaPerBitTimeCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:28:30,177 [WARN] IP:2250 - WatchdogStartValueCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 00:28:30,216 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2025-09-23 00:41:26,796 [INFO] WebApp:194 - Connection lost
+2025-09-23 00:41:27,968 [INFO] WebApp:191 - Connection restablished
+2025-09-23 00:41:45,053 [INFO] WebApp:194 - Connection lost
+2025-09-23 18:18:47,960 [INFO] WebApp:191 - Connection restablished
+2025-09-23 18:18:48,789 [INFO] WebApp:194 - Connection lost
+2025-09-23 18:18:55,294 [INFO] WebApp:191 - Connection restablished
+2025-09-23 19:11:30,623 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 734665248 Bytes (1073741824)
+2025-09-23 19:11:31,753 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 756685344 Bytes (1073741824)
+2025-09-23 19:11:32,093 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 783948320 Bytes (1073741824)
+2025-09-23 19:11:32,857 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: SYS
+2025-09-23 19:11:32,857 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: RCC
+2025-09-23 19:11:32,857 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: NUCLEO-G491RE
+2025-09-23 19:11:32,857 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: NVIC
+2025-09-23 19:11:32,857 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: GPIO
+2025-09-23 19:11:32,857 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: FDCAN
+2025-09-23 19:11:32,859 [INFO] CodeGenerator:892 - code generatio: config db path: C:\ST\STM32CubeIDE_1.18.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.15.0.202507011659\\db\
+2025-09-23 19:11:32,860 [WARN] IP:2250 - MessageRAMOffset not found: check if there is a RefParameter without a condition.
+2025-09-23 19:11:32,860 [WARN] IP:2250 - RxFifo0ElmtsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 19:11:32,860 [WARN] IP:2250 - RxFifo0ElmtSize not found: check if there is a RefParameter without a condition.
+2025-09-23 19:11:32,860 [WARN] IP:2250 - RxFifo1ElmtsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 19:11:32,861 [WARN] IP:2250 - RxFifo1ElmtSize not found: check if there is a RefParameter without a condition.
+2025-09-23 19:11:32,861 [WARN] IP:2250 - RxBuffersNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 19:11:32,861 [WARN] IP:2250 - RxBufferSize not found: check if there is a RefParameter without a condition.
+2025-09-23 19:11:32,861 [WARN] IP:2250 - TxEventsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 19:11:32,861 [WARN] IP:2250 - TxBuffersNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 19:11:32,861 [WARN] IP:2250 - TxFifoQueueElmtsNbr not found: check if there is a RefParameter without a condition.
+2025-09-23 19:11:32,861 [WARN] IP:2250 - TxElmtSize not found: check if there is a RefParameter without a condition.
+2025-09-23 19:11:32,861 [WARN] IP:2250 - ClockCalibrationCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 19:11:32,861 [WARN] IP:2250 - ClockDividerCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 19:11:32,861 [WARN] IP:2250 - MinOscClkPeriodsCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 19:11:32,861 [WARN] IP:2250 - TimeQuantaPerBitTimeCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 19:11:32,861 [WARN] IP:2250 - WatchdogStartValueCCU not found: check if there is a RefParameter without a condition.
+2025-09-23 19:11:32,953 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\can_PROTOCOL\MXTmpFiles\license.tmp_save
+2025-09-23 19:11:33,271 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\can_PROTOCOL\MXTmpFiles\license.tmp
+2025-09-23 19:11:33,349 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\can_PROTOCOL\MXTmpFiles\gpio.tmp_save
+2025-09-23 19:11:33,493 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\can_PROTOCOL\MXTmpFiles\gpio.tmp
+2025-09-23 19:11:33,634 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\can_PROTOCOL\Core\Inc\stm32g4xx_nucleo_conf.h_save
+2025-09-23 19:11:33,748 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\can_PROTOCOL\Core\Inc\stm32g4xx_nucleo_conf.h
+2025-09-23 19:11:33,758 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\can_PROTOCOL\MXTmpFiles\bsp_inc.tmp_save
+2025-09-23 19:11:33,890 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\can_PROTOCOL\MXTmpFiles\bsp_inc.tmp
+2025-09-23 19:11:33,897 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\can_PROTOCOL\MXTmpFiles\bsp_common_vars.tmp_save
+2025-09-23 19:11:34,028 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\can_PROTOCOL\MXTmpFiles\bsp_common_vars.tmp
+2025-09-23 19:11:34,037 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\can_PROTOCOL\MXTmpFiles\bsp_common_init.tmp_save
+2025-09-23 19:11:34,137 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\can_PROTOCOL\MXTmpFiles\bsp_common_init.tmp
+2025-09-23 19:11:34,143 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\can_PROTOCOL\MXTmpFiles\bsp_common_demo_before_while.tmp_save
+2025-09-23 19:11:34,248 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\can_PROTOCOL\MXTmpFiles\bsp_common_demo_before_while.tmp
+2025-09-23 19:11:34,257 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\can_PROTOCOL\MXTmpFiles\bsp_common_demo_inside_while.tmp_save
+2025-09-23 19:11:34,350 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\can_PROTOCOL\MXTmpFiles\bsp_common_demo_inside_while.tmp
+2025-09-23 19:11:34,358 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\can_PROTOCOL\MXTmpFiles\bsp_common_demo_fct.tmp_save
+2025-09-23 19:11:34,458 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\can_PROTOCOL\MXTmpFiles\bsp_common_demo_fct.tmp
+2025-09-23 19:11:34,482 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\can_PROTOCOL\Core\Src\stm32g4xx_it.c_save
+2025-09-23 19:11:34,815 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\can_PROTOCOL\Core\Src\stm32g4xx_it.c
+2025-09-23 19:11:34,824 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\can_PROTOCOL\Core\Inc\stm32g4xx_it.h_save
+2025-09-23 19:11:34,900 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\can_PROTOCOL\Core\Inc\stm32g4xx_it.h
+2025-09-23 19:11:34,922 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\can_PROTOCOL\Core\Src\stm32g4xx_hal_msp.c_save
+2025-09-23 19:11:35,128 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\can_PROTOCOL\Core\Src\stm32g4xx_hal_msp.c
+2025-09-23 19:11:35,135 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\can_PROTOCOL\MXTmpFiles\system.tmp_save
+2025-09-23 19:11:35,202 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\can_PROTOCOL\MXTmpFiles\system.tmp
+2025-09-23 19:11:35,215 [INFO] CodeEngine:321 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\can_PROTOCOL\Core\Inc\stm32g4xx_hal_conf.h_save
+2025-09-23 19:11:35,274 [INFO] CodeEngine:345 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\can_PROTOCOL\Core\Inc\stm32g4xx_hal_conf.h
+2025-09-23 19:11:35,304 [WARN] IPConfigManager:3238 - Warning: the RefConfig RCC_CommonPeriphClockConfig is not available in your config.xml file
+2025-09-23 19:11:35,315 [INFO] ApiDbMcu:532 - Load IP Config File for FDCAN1
+2025-09-23 19:11:35,331 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\can_PROTOCOL\Core\Inc\main.h_save
+2025-09-23 19:11:35,465 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\can_PROTOCOL\Core\Inc\main.h
+2025-09-23 19:11:35,478 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\can_PROTOCOL\Core\Src\main.c_save
+2025-09-23 19:11:35,613 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\can_PROTOCOL\Core\Src\main.c
+2025-09-23 19:11:36,070 [INFO] ProjectBuilder:3606 - Time for Copy HAL[1] : 276mS.
+2025-09-23 19:11:36,082 [INFO] ProjectBuilder:5216 - Project Generator version: 4.7.0-B52
+2025-09-23 19:11:36,188 [INFO] ConfigFileManager:1595 - The Die is : DIE479
+2025-09-23 19:11:37,949 [INFO] ProjectBuilder:5496 - Time for Generating toolchain IDE Files: 1866mS.
+2025-09-23 19:11:37,949 [INFO] ProjectBuilder:3463 - Time for Copy CMSIS : 0mS.
+2025-09-23 19:11:37,952 [INFO] ProjectBuilder:3463 - Time for Copy CMSIS : 1mS.
+2025-09-23 19:11:40,284 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2025-09-23 19:11:40,286 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 

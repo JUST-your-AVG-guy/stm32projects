@@ -1,0 +1,10 @@
+15:29:17 **** Incremental Build of configuration Debug for project I2C_polling ****
+make -j18 all 
+arm-none-eabi-size  I2C_polling.elf 
+   text	   data	    bss	    dec	    hex	filename
+  15956	     92	   2132	  18180	   4704	I2C_polling.elf
+Finished building: default.size.stdout
+ 
+
+15:29:18 Build Finished. 0 errors, 0 warnings. (took 747ms)
+

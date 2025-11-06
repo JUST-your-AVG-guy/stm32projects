@@ -1,0 +1,37 @@
+#include <gui/model/Model.hpp>
+#include <gui/model/ModelListener.hpp>
+#include "main.h"
+battery_t b;
+motor_t m;
+target_t t;
+system_t s;
+Model::Model() : modelListener(0)
+{
+
+}
+
+void Model::tick()
+{
+#ifndef SIMULATOR
+            b.voltage=44;
+            b.temp=45;
+            m.current=25;
+            m.temp=45;
+            t.range=300;
+            t.speed=60;
+            strcpy(s.time,"09:45:36");
+            s.temp=31;
+
+			modelListener->rpm(500);
+			modelListener->battery1(b);
+			modelListener->battery2(b);
+			modelListener->soc(78);
+			modelListener->motor(m);
+			modelListener->target(t);
+			modelListener->system(s);
+
+
+
+#endif
+}
+

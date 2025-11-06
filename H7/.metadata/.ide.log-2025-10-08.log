@@ -1,0 +1,121 @@
+2025-10-09 00:00:03,283 [INFO] WebApp:191 - Connection restablished
+2025-10-09 00:02:25,206 [WARN] IP:2250 - ClockDivider not found: check if there is a RefParameter without a condition.
+2025-10-09 00:02:25,207 [WARN] IP:2250 - ClockDividerCCU not found: check if there is a RefParameter without a condition.
+2025-10-09 00:02:25,207 [WARN] IP:2250 - MinOscClkPeriodsCCU not found: check if there is a RefParameter without a condition.
+2025-10-09 00:02:25,208 [WARN] IP:2250 - TimeQuantaPerBitTimeCCU not found: check if there is a RefParameter without a condition.
+2025-10-09 00:02:25,208 [WARN] IP:2250 - WatchdogStartValueCCU not found: check if there is a RefParameter without a condition.
+2025-10-09 00:02:25,314 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2025-10-09 00:02:37,784 [INFO] WebApp:194 - Connection lost
+2025-10-09 00:02:38,249 [INFO] WebApp:191 - Connection restablished
+2025-10-09 00:04:21,035 [WARN] IP:2250 - ClockDivider not found: check if there is a RefParameter without a condition.
+2025-10-09 00:04:21,035 [WARN] IP:2250 - ClockDividerCCU not found: check if there is a RefParameter without a condition.
+2025-10-09 00:04:21,035 [WARN] IP:2250 - MinOscClkPeriodsCCU not found: check if there is a RefParameter without a condition.
+2025-10-09 00:04:21,035 [WARN] IP:2250 - TimeQuantaPerBitTimeCCU not found: check if there is a RefParameter without a condition.
+2025-10-09 00:04:21,035 [WARN] IP:2250 - WatchdogStartValueCCU not found: check if there is a RefParameter without a condition.
+2025-10-09 00:04:21,090 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2025-10-09 00:04:24,266 [INFO] WebApp:194 - Connection lost
+2025-10-09 00:04:25,703 [WARN] IP:2250 - ClockDivider not found: check if there is a RefParameter without a condition.
+2025-10-09 00:04:25,703 [WARN] IP:2250 - ClockDividerCCU not found: check if there is a RefParameter without a condition.
+2025-10-09 00:04:25,703 [WARN] IP:2250 - MinOscClkPeriodsCCU not found: check if there is a RefParameter without a condition.
+2025-10-09 00:04:25,703 [WARN] IP:2250 - TimeQuantaPerBitTimeCCU not found: check if there is a RefParameter without a condition.
+2025-10-09 00:04:25,703 [WARN] IP:2250 - WatchdogStartValueCCU not found: check if there is a RefParameter without a condition.
+2025-10-09 00:04:25,764 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2025-10-09 00:04:25,822 [WARN] IP:2250 - ClockDivider not found: check if there is a RefParameter without a condition.
+2025-10-09 00:04:25,822 [WARN] IP:2250 - ClockDividerCCU not found: check if there is a RefParameter without a condition.
+2025-10-09 00:04:25,822 [WARN] IP:2250 - MinOscClkPeriodsCCU not found: check if there is a RefParameter without a condition.
+2025-10-09 00:04:25,822 [WARN] IP:2250 - TimeQuantaPerBitTimeCCU not found: check if there is a RefParameter without a condition.
+2025-10-09 00:04:25,822 [WARN] IP:2250 - WatchdogStartValueCCU not found: check if there is a RefParameter without a condition.
+2025-10-09 00:04:25,871 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2025-10-09 00:04:31,203 [WARN] IP:2250 - ClockDivider not found: check if there is a RefParameter without a condition.
+2025-10-09 00:04:31,203 [WARN] IP:2250 - ClockDividerCCU not found: check if there is a RefParameter without a condition.
+2025-10-09 00:04:31,203 [WARN] IP:2250 - MinOscClkPeriodsCCU not found: check if there is a RefParameter without a condition.
+2025-10-09 00:04:31,203 [WARN] IP:2250 - TimeQuantaPerBitTimeCCU not found: check if there is a RefParameter without a condition.
+2025-10-09 00:04:31,203 [WARN] IP:2250 - WatchdogStartValueCCU not found: check if there is a RefParameter without a condition.
+2025-10-09 00:04:31,260 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2025-10-09 00:04:31,330 [WARN] IP:2250 - ClockDivider not found: check if there is a RefParameter without a condition.
+2025-10-09 00:04:31,330 [WARN] IP:2250 - ClockDividerCCU not found: check if there is a RefParameter without a condition.
+2025-10-09 00:04:31,330 [WARN] IP:2250 - MinOscClkPeriodsCCU not found: check if there is a RefParameter without a condition.
+2025-10-09 00:04:31,330 [WARN] IP:2250 - TimeQuantaPerBitTimeCCU not found: check if there is a RefParameter without a condition.
+2025-10-09 00:04:31,330 [WARN] IP:2250 - WatchdogStartValueCCU not found: check if there is a RefParameter without a condition.
+2025-10-09 00:04:31,375 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2025-10-09 00:04:57,356 [WARN] IP:2250 - ClockDivider not found: check if there is a RefParameter without a condition.
+2025-10-09 00:04:57,356 [WARN] IP:2250 - ClockDividerCCU not found: check if there is a RefParameter without a condition.
+2025-10-09 00:04:57,356 [WARN] IP:2250 - MinOscClkPeriodsCCU not found: check if there is a RefParameter without a condition.
+2025-10-09 00:04:57,356 [WARN] IP:2250 - TimeQuantaPerBitTimeCCU not found: check if there is a RefParameter without a condition.
+2025-10-09 00:04:57,356 [WARN] IP:2250 - WatchdogStartValueCCU not found: check if there is a RefParameter without a condition.
+2025-10-09 00:04:57,412 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2025-10-09 00:04:57,473 [WARN] IP:2250 - ClockDivider not found: check if there is a RefParameter without a condition.
+2025-10-09 00:04:57,473 [WARN] IP:2250 - ClockDividerCCU not found: check if there is a RefParameter without a condition.
+2025-10-09 00:04:57,473 [WARN] IP:2250 - MinOscClkPeriodsCCU not found: check if there is a RefParameter without a condition.
+2025-10-09 00:04:57,473 [WARN] IP:2250 - TimeQuantaPerBitTimeCCU not found: check if there is a RefParameter without a condition.
+2025-10-09 00:04:57,473 [WARN] IP:2250 - WatchdogStartValueCCU not found: check if there is a RefParameter without a condition.
+2025-10-09 00:04:57,525 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2025-10-09 00:05:00,596 [WARN] IP:2250 - ClockDivider not found: check if there is a RefParameter without a condition.
+2025-10-09 00:05:00,596 [WARN] IP:2250 - ClockDividerCCU not found: check if there is a RefParameter without a condition.
+2025-10-09 00:05:00,596 [WARN] IP:2250 - MinOscClkPeriodsCCU not found: check if there is a RefParameter without a condition.
+2025-10-09 00:05:00,596 [WARN] IP:2250 - TimeQuantaPerBitTimeCCU not found: check if there is a RefParameter without a condition.
+2025-10-09 00:05:00,596 [WARN] IP:2250 - WatchdogStartValueCCU not found: check if there is a RefParameter without a condition.
+2025-10-09 00:05:00,652 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2025-10-09 00:05:00,711 [WARN] IP:2250 - ClockDivider not found: check if there is a RefParameter without a condition.
+2025-10-09 00:05:00,712 [WARN] IP:2250 - ClockDividerCCU not found: check if there is a RefParameter without a condition.
+2025-10-09 00:05:00,712 [WARN] IP:2250 - MinOscClkPeriodsCCU not found: check if there is a RefParameter without a condition.
+2025-10-09 00:05:00,712 [WARN] IP:2250 - TimeQuantaPerBitTimeCCU not found: check if there is a RefParameter without a condition.
+2025-10-09 00:05:00,712 [WARN] IP:2250 - WatchdogStartValueCCU not found: check if there is a RefParameter without a condition.
+2025-10-09 00:05:00,758 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2025-10-09 00:05:32,880 [INFO] WebApp:191 - Connection restablished
+2025-10-09 00:13:17,349 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 701133232 Bytes (1073741824)
+2025-10-09 00:13:20,737 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 801802688 Bytes (1073741824)
+2025-10-09 00:13:21,221 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: FDCAN
+2025-10-09 00:13:21,221 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: RCC
+2025-10-09 00:13:21,222 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: FDCAN
+2025-10-09 00:13:21,222 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: MEMORYMAP
+2025-10-09 00:13:21,222 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: SYS
+2025-10-09 00:13:21,222 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: ADC
+2025-10-09 00:13:21,222 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: NVIC
+2025-10-09 00:13:21,224 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: GPIO
+2025-10-09 00:13:21,225 [INFO] CodeGenerator:892 - code generatio: config db path: C:\ST\STM32CubeIDE_1.18.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.15.0.202507011659\\db\
+2025-10-09 00:13:21,239 [WARN] IP:2250 - ClockDivider not found: check if there is a RefParameter without a condition.
+2025-10-09 00:13:21,240 [WARN] IP:2250 - ClockDividerCCU not found: check if there is a RefParameter without a condition.
+2025-10-09 00:13:21,240 [WARN] IP:2250 - MinOscClkPeriodsCCU not found: check if there is a RefParameter without a condition.
+2025-10-09 00:13:21,240 [WARN] IP:2250 - TimeQuantaPerBitTimeCCU not found: check if there is a RefParameter without a condition.
+2025-10-09 00:13:21,240 [WARN] IP:2250 - WatchdogStartValueCCU not found: check if there is a RefParameter without a condition.
+2025-10-09 00:13:21,246 [WARN] IP:2250 - ClockDivider not found: check if there is a RefParameter without a condition.
+2025-10-09 00:13:21,246 [WARN] IP:2250 - ClockDividerCCU not found: check if there is a RefParameter without a condition.
+2025-10-09 00:13:21,246 [WARN] IP:2250 - MinOscClkPeriodsCCU not found: check if there is a RefParameter without a condition.
+2025-10-09 00:13:21,246 [WARN] IP:2250 - TimeQuantaPerBitTimeCCU not found: check if there is a RefParameter without a condition.
+2025-10-09 00:13:21,246 [WARN] IP:2250 - WatchdogStartValueCCU not found: check if there is a RefParameter without a condition.
+2025-10-09 00:13:21,550 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\H7\live\MXTmpFiles\license.tmp_save
+2025-10-09 00:13:22,260 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\H7\live\MXTmpFiles\license.tmp
+2025-10-09 00:13:22,677 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\H7\live\MXTmpFiles\gpio.tmp_save
+2025-10-09 00:13:22,861 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\H7\live\MXTmpFiles\gpio.tmp
+2025-10-09 00:13:24,150 [WARN] IPConfigManager:103 - WARNING: Missing Config File for MEMORYMAP ip!!
+2025-10-09 00:13:24,609 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\H7\live\MXTmpFiles\cortex.tmp_save
+2025-10-09 00:13:24,695 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\H7\live\MXTmpFiles\cortex.tmp
+2025-10-09 00:13:24,743 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\H7\live\Core\Src\stm32h7xx_it.c_save
+2025-10-09 00:13:24,869 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\H7\live\Core\Src\stm32h7xx_it.c
+2025-10-09 00:13:24,878 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\H7\live\Core\Inc\stm32h7xx_it.h_save
+2025-10-09 00:13:24,944 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\H7\live\Core\Inc\stm32h7xx_it.h
+2025-10-09 00:13:25,407 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\H7\live\Core\Src\stm32h7xx_hal_msp.c_save
+2025-10-09 00:13:25,545 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\H7\live\Core\Src\stm32h7xx_hal_msp.c
+2025-10-09 00:13:25,551 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\H7\live\MXTmpFiles\system.tmp_save
+2025-10-09 00:13:25,606 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\H7\live\MXTmpFiles\system.tmp
+2025-10-09 00:13:25,624 [INFO] CodeEngine:321 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\H7\live\Core\Inc\stm32h7xx_hal_conf.h_save
+2025-10-09 00:13:25,682 [INFO] CodeEngine:345 - Generated code: C:\Users\aravi\STM32CubeIDE\H7\live\Core\Inc\stm32h7xx_hal_conf.h
+2025-10-09 00:13:25,746 [INFO] ApiDbMcu:532 - Load IP Config File for ADC3
+2025-10-09 00:13:25,750 [INFO] ApiDbMcu:532 - Load IP Config File for FDCAN1
+2025-10-09 00:13:25,753 [INFO] ApiDbMcu:532 - Load IP Config File for FDCAN2
+2025-10-09 00:13:25,757 [INFO] ApiDbMcu:532 - Load IP Config File for RCC
+2025-10-09 00:13:25,768 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\H7\live\Core\Inc\main.h_save
+2025-10-09 00:13:25,848 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\H7\live\Core\Inc\main.h
+2025-10-09 00:13:25,855 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\H7\live\Core\Src\main.c_save
+2025-10-09 00:13:26,012 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\H7\live\Core\Src\main.c
+2025-10-09 00:13:26,501 [INFO] ProjectBuilder:3606 - Time for Copy HAL[1] : 226mS.
+2025-10-09 00:13:26,508 [INFO] ProjectBuilder:5216 - Project Generator version: 4.7.0-B52
+2025-10-09 00:13:26,615 [INFO] ConfigFileManager:1595 - The Die is : DIE450
+2025-10-09 00:13:26,634 [INFO] ApiDbMcu:532 - Load IP Config File for FATFS
+2025-10-09 00:13:26,641 [INFO] ApiDbMcu:532 - Load IP Config File for FREERTOS
+2025-10-09 00:13:26,644 [INFO] ApiDbMcu:532 - Load IP Config File for LIBJPEG
+2025-10-09 00:13:26,649 [INFO] ApiDbMcu:532 - Load IP Config File for LWIP
+2025-10-09 00:13:26,656 [INFO] ApiDbMcu:532 - Load IP Config File for MBEDTLS
+2025-10-09 00:13:26,662 [INFO] ApiDbMcu:532 - Load IP Config File for USB_DEVICE
+2025-10-09 00:13:26,667 [INFO] ApiDbMcu:532 - Load IP Config File for USB_HOST

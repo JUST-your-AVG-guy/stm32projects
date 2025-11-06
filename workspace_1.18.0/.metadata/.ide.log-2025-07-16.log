@@ -1,0 +1,176 @@
+2025-07-17 00:02:16,116 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 648753640 Bytes (1073741824)
+2025-07-17 00:02:19,014 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 752148616 Bytes (1073741824)
+2025-07-17 00:02:19,445 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: NVIC
+2025-07-17 00:02:19,447 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: USART
+2025-07-17 00:02:19,447 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: SYS
+2025-07-17 00:02:19,448 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: GPIO
+2025-07-17 00:02:19,448 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: RCC
+2025-07-17 00:02:19,448 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: I2C
+2025-07-17 00:02:19,451 [INFO] CodeGenerator:892 - code generatio: config db path: C:\ST\STM32CubeIDE_1.18.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.15.0.202507011659\\db\
+2025-07-17 00:02:19,452 [WARN] IP:2250 - I2C_Coeff_DF not found: check if there is a RefParameter without a condition.
+2025-07-17 00:02:19,452 [WARN] IP:2250 - Analog_Filter not found: check if there is a RefParameter without a condition.
+2025-07-17 00:02:19,530 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\MXTmpFiles\license.tmp_save
+2025-07-17 00:02:19,871 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\MXTmpFiles\license.tmp
+2025-07-17 00:02:19,903 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\MXTmpFiles\gpio.tmp_save
+2025-07-17 00:02:20,152 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\MXTmpFiles\gpio.tmp
+2025-07-17 00:02:20,278 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\Core\Src\stm32f4xx_it.c_save
+2025-07-17 00:02:20,593 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\Core\Src\stm32f4xx_it.c
+2025-07-17 00:02:20,602 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\Core\Inc\stm32f4xx_it.h_save
+2025-07-17 00:02:20,699 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\Core\Inc\stm32f4xx_it.h
+2025-07-17 00:02:20,715 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\Core\Src\stm32f4xx_hal_msp.c_save
+2025-07-17 00:02:20,886 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\Core\Src\stm32f4xx_hal_msp.c
+2025-07-17 00:02:20,898 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\MXTmpFiles\system.tmp_save
+2025-07-17 00:02:20,987 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\MXTmpFiles\system.tmp
+2025-07-17 00:02:21,000 [INFO] CodeEngine:321 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\Core\Inc\stm32f4xx_hal_conf.h_save
+2025-07-17 00:02:21,102 [INFO] CodeEngine:345 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\Core\Inc\stm32f4xx_hal_conf.h
+2025-07-17 00:02:21,149 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\Core\Inc\main.h_save
+2025-07-17 00:02:21,247 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\Core\Inc\main.h
+2025-07-17 00:02:21,254 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\Core\Src\main.c_save
+2025-07-17 00:02:21,382 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\Core\Src\main.c
+2025-07-17 00:02:21,919 [INFO] ProjectBuilder:3606 - Time for Copy HAL[1] : 242mS.
+2025-07-17 00:02:21,927 [INFO] ProjectBuilder:5216 - Project Generator version: 4.7.0-B52
+2025-07-17 00:02:22,017 [INFO] ConfigFileManager:1595 - The Die is : DIE433
+2025-07-17 00:02:23,010 [INFO] ProjectBuilder:5496 - Time for Generating toolchain IDE Files: 1082mS.
+2025-07-17 00:02:23,010 [INFO] ProjectBuilder:3463 - Time for Copy CMSIS : 0mS.
+2025-07-17 00:02:23,013 [INFO] ProjectBuilder:3463 - Time for Copy CMSIS : 0mS.
+2025-07-17 00:04:25,796 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 671826400 Bytes (1073741824)
+2025-07-17 00:04:26,143 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: NVIC
+2025-07-17 00:04:26,143 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: USART
+2025-07-17 00:04:26,143 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: SYS
+2025-07-17 00:04:26,144 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: GPIO
+2025-07-17 00:04:26,144 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: RCC
+2025-07-17 00:04:26,144 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: I2C
+2025-07-17 00:04:26,146 [INFO] CodeGenerator:892 - code generatio: config db path: C:\ST\STM32CubeIDE_1.18.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.15.0.202507011659\\db\
+2025-07-17 00:04:26,147 [WARN] IP:2250 - I2C_Coeff_DF not found: check if there is a RefParameter without a condition.
+2025-07-17 00:04:26,147 [WARN] IP:2250 - Analog_Filter not found: check if there is a RefParameter without a condition.
+2025-07-17 00:04:26,220 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\MXTmpFiles\license.tmp_save
+2025-07-17 00:04:26,288 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\MXTmpFiles\license.tmp
+2025-07-17 00:04:26,329 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\MXTmpFiles\gpio.tmp_save
+2025-07-17 00:04:26,394 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\MXTmpFiles\gpio.tmp
+2025-07-17 00:04:26,518 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\Core\Src\stm32f4xx_it.c_save
+2025-07-17 00:04:26,599 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\Core\Src\stm32f4xx_it.c
+2025-07-17 00:04:26,608 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\Core\Inc\stm32f4xx_it.h_save
+2025-07-17 00:04:26,693 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\Core\Inc\stm32f4xx_it.h
+2025-07-17 00:04:26,707 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\Core\Src\stm32f4xx_hal_msp.c_save
+2025-07-17 00:04:26,802 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\Core\Src\stm32f4xx_hal_msp.c
+2025-07-17 00:04:26,808 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\MXTmpFiles\system.tmp_save
+2025-07-17 00:04:26,871 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\MXTmpFiles\system.tmp
+2025-07-17 00:04:26,888 [INFO] CodeEngine:321 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\Core\Inc\stm32f4xx_hal_conf.h_save
+2025-07-17 00:04:26,970 [INFO] CodeEngine:345 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\Core\Inc\stm32f4xx_hal_conf.h
+2025-07-17 00:04:27,014 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\Core\Inc\main.h_save
+2025-07-17 00:04:27,098 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\Core\Inc\main.h
+2025-07-17 00:04:27,106 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\Core\Src\main.c_save
+2025-07-17 00:04:27,204 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\Core\Src\main.c
+2025-07-17 00:04:27,429 [INFO] ProjectBuilder:3606 - Time for Copy HAL[1] : 106mS.
+2025-07-17 00:04:27,432 [INFO] ProjectBuilder:5216 - Project Generator version: 4.7.0-B52
+2025-07-17 00:04:27,501 [INFO] ConfigFileManager:1595 - The Die is : DIE433
+2025-07-17 00:04:28,259 [INFO] ProjectBuilder:5496 - Time for Generating toolchain IDE Files: 827mS.
+2025-07-17 00:04:28,260 [INFO] ProjectBuilder:3463 - Time for Copy CMSIS : 1mS.
+2025-07-17 00:04:28,262 [INFO] ProjectBuilder:3463 - Time for Copy CMSIS : 0mS.
+2025-07-17 00:05:12,845 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 668633264 Bytes (1073741824)
+2025-07-17 00:05:13,121 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: NVIC
+2025-07-17 00:05:13,121 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: USART
+2025-07-17 00:05:13,121 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: SYS
+2025-07-17 00:05:13,121 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: GPIO
+2025-07-17 00:05:13,122 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: RCC
+2025-07-17 00:05:13,122 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: I2C
+2025-07-17 00:05:13,123 [INFO] CodeGenerator:892 - code generatio: config db path: C:\ST\STM32CubeIDE_1.18.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.15.0.202507011659\\db\
+2025-07-17 00:05:13,125 [WARN] IP:2250 - I2C_Coeff_DF not found: check if there is a RefParameter without a condition.
+2025-07-17 00:05:13,125 [WARN] IP:2250 - Analog_Filter not found: check if there is a RefParameter without a condition.
+2025-07-17 00:05:13,258 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\MXTmpFiles\license.tmp_save
+2025-07-17 00:05:13,318 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\MXTmpFiles\license.tmp
+2025-07-17 00:05:13,345 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\MXTmpFiles\gpio.tmp_save
+2025-07-17 00:05:13,402 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\MXTmpFiles\gpio.tmp
+2025-07-17 00:05:13,458 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\Core\Src\stm32f4xx_it.c_save
+2025-07-17 00:05:13,522 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\Core\Src\stm32f4xx_it.c
+2025-07-17 00:05:13,528 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\Core\Inc\stm32f4xx_it.h_save
+2025-07-17 00:05:13,583 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\Core\Inc\stm32f4xx_it.h
+2025-07-17 00:05:13,592 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\Core\Src\stm32f4xx_hal_msp.c_save
+2025-07-17 00:05:13,662 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\Core\Src\stm32f4xx_hal_msp.c
+2025-07-17 00:05:13,666 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\MXTmpFiles\system.tmp_save
+2025-07-17 00:05:13,710 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\MXTmpFiles\system.tmp
+2025-07-17 00:05:13,718 [INFO] CodeEngine:321 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\Core\Inc\stm32f4xx_hal_conf.h_save
+2025-07-17 00:05:13,775 [INFO] CodeEngine:345 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\Core\Inc\stm32f4xx_hal_conf.h
+2025-07-17 00:05:13,803 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\Core\Inc\main.h_save
+2025-07-17 00:05:13,856 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\Core\Inc\main.h
+2025-07-17 00:05:13,860 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\Core\Src\main.c_save
+2025-07-17 00:05:13,939 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\Core\Src\main.c
+2025-07-17 00:05:14,154 [INFO] ProjectBuilder:3606 - Time for Copy HAL[1] : 98mS.
+2025-07-17 00:05:14,157 [INFO] ProjectBuilder:5216 - Project Generator version: 4.7.0-B52
+2025-07-17 00:05:14,220 [INFO] ConfigFileManager:1595 - The Die is : DIE433
+2025-07-17 00:05:14,830 [INFO] ProjectBuilder:5496 - Time for Generating toolchain IDE Files: 673mS.
+2025-07-17 00:05:14,831 [INFO] ProjectBuilder:3463 - Time for Copy CMSIS : 0mS.
+2025-07-17 00:05:14,835 [INFO] ProjectBuilder:3463 - Time for Copy CMSIS : 0mS.
+2025-07-17 00:14:09,340 [INFO] WebApp:194 - Connection lost
+2025-07-17 00:14:09,546 [INFO] WebApp:191 - Connection restablished
+2025-07-17 00:20:55,409 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 876989264 Bytes (1073741824)
+2025-07-17 00:20:58,303 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 1008583504 Bytes (1073741824)
+2025-07-17 00:20:58,777 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: NVIC
+2025-07-17 00:20:58,778 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: USART
+2025-07-17 00:20:58,778 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: SYS
+2025-07-17 00:20:58,779 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: GPIO
+2025-07-17 00:20:58,780 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: RCC
+2025-07-17 00:20:58,780 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: I2C
+2025-07-17 00:20:58,781 [INFO] CodeGenerator:892 - code generatio: config db path: C:\ST\STM32CubeIDE_1.18.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.15.0.202507011659\\db\
+2025-07-17 00:20:58,784 [WARN] IP:2250 - I2C_Coeff_DF not found: check if there is a RefParameter without a condition.
+2025-07-17 00:20:58,784 [WARN] IP:2250 - Analog_Filter not found: check if there is a RefParameter without a condition.
+2025-07-17 00:20:58,914 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\MXTmpFiles\license.tmp_save
+2025-07-17 00:20:59,260 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\MXTmpFiles\license.tmp
+2025-07-17 00:20:59,297 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\MXTmpFiles\gpio.tmp_save
+2025-07-17 00:20:59,517 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\MXTmpFiles\gpio.tmp
+2025-07-17 00:20:59,641 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\Core\Src\stm32f4xx_it.c_save
+2025-07-17 00:20:59,975 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\Core\Src\stm32f4xx_it.c
+2025-07-17 00:20:59,986 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\Core\Inc\stm32f4xx_it.h_save
+2025-07-17 00:21:00,101 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\Core\Inc\stm32f4xx_it.h
+2025-07-17 00:21:00,118 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\Core\Src\stm32f4xx_hal_msp.c_save
+2025-07-17 00:21:00,320 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\Core\Src\stm32f4xx_hal_msp.c
+2025-07-17 00:21:00,333 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\MXTmpFiles\system.tmp_save
+2025-07-17 00:21:00,436 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\MXTmpFiles\system.tmp
+2025-07-17 00:21:00,455 [INFO] CodeEngine:321 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\Core\Inc\stm32f4xx_hal_conf.h_save
+2025-07-17 00:21:00,569 [INFO] CodeEngine:345 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\Core\Inc\stm32f4xx_hal_conf.h
+2025-07-17 00:21:00,635 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\Core\Inc\main.h_save
+2025-07-17 00:21:00,769 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\Core\Inc\main.h
+2025-07-17 00:21:00,780 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\Core\Src\main.c_save
+2025-07-17 00:21:00,943 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\Core\Src\main.c
+2025-07-17 00:21:01,307 [INFO] ProjectBuilder:3606 - Time for Copy HAL[1] : 192mS.
+2025-07-17 00:21:01,312 [INFO] ProjectBuilder:5216 - Project Generator version: 4.7.0-B52
+2025-07-17 00:21:01,421 [INFO] ConfigFileManager:1595 - The Die is : DIE433
+2025-07-17 00:21:03,038 [INFO] ProjectBuilder:5496 - Time for Generating toolchain IDE Files: 1726mS.
+2025-07-17 00:21:03,043 [INFO] ProjectBuilder:3463 - Time for Copy CMSIS : 1mS.
+2025-07-17 00:21:03,059 [INFO] ProjectBuilder:3463 - Time for Copy CMSIS : 0mS.
+2025-07-17 00:34:53,959 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 711365736 Bytes (1073741824)
+2025-07-17 00:34:55,825 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 752437064 Bytes (1073741824)
+2025-07-17 00:34:58,135 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 814648424 Bytes (1073741824)
+2025-07-17 00:34:58,590 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: NVIC
+2025-07-17 00:34:58,590 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: USART
+2025-07-17 00:34:58,590 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: SYS
+2025-07-17 00:34:58,592 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: GPIO
+2025-07-17 00:34:58,592 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: RCC
+2025-07-17 00:34:58,592 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: I2C
+2025-07-17 00:34:58,593 [INFO] CodeGenerator:892 - code generatio: config db path: C:\ST\STM32CubeIDE_1.18.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.15.0.202507011659\\db\
+2025-07-17 00:34:58,595 [WARN] IP:2250 - I2C_Coeff_DF not found: check if there is a RefParameter without a condition.
+2025-07-17 00:34:58,595 [WARN] IP:2250 - Analog_Filter not found: check if there is a RefParameter without a condition.
+2025-07-17 00:34:58,682 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\MXTmpFiles\license.tmp_save
+2025-07-17 00:34:59,045 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\MXTmpFiles\license.tmp
+2025-07-17 00:34:59,084 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\MXTmpFiles\gpio.tmp_save
+2025-07-17 00:34:59,337 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\MXTmpFiles\gpio.tmp
+2025-07-17 00:34:59,469 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\Core\Src\stm32f4xx_it.c_save
+2025-07-17 00:34:59,879 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\Core\Src\stm32f4xx_it.c
+2025-07-17 00:34:59,885 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\Core\Inc\stm32f4xx_it.h_save
+2025-07-17 00:35:00,017 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\Core\Inc\stm32f4xx_it.h
+2025-07-17 00:35:00,039 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\Core\Src\stm32f4xx_hal_msp.c_save
+2025-07-17 00:35:00,271 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\Core\Src\stm32f4xx_hal_msp.c
+2025-07-17 00:35:00,284 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\MXTmpFiles\system.tmp_save
+2025-07-17 00:35:00,390 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\MXTmpFiles\system.tmp
+2025-07-17 00:35:00,407 [INFO] CodeEngine:321 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\Core\Inc\stm32f4xx_hal_conf.h_save
+2025-07-17 00:35:00,503 [INFO] CodeEngine:345 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\Core\Inc\stm32f4xx_hal_conf.h
+2025-07-17 00:35:00,565 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\Core\Inc\main.h_save
+2025-07-17 00:35:00,693 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\Core\Inc\main.h
+2025-07-17 00:35:00,701 [INFO] CodeEngine:265 - oldGeneratedFile, C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\Core\Src\main.c_save
+2025-07-17 00:35:00,853 [INFO] CodeEngine:289 - Generated code: C:\Users\aravi\STM32CubeIDE\workspace_1.18.0\I2C_polling\Core\Src\main.c
+2025-07-17 00:35:01,373 [INFO] ProjectBuilder:3606 - Time for Copy HAL[1] : 183mS.
+2025-07-17 00:35:01,376 [INFO] ProjectBuilder:5216 - Project Generator version: 4.7.0-B52
+2025-07-17 00:35:01,469 [INFO] ConfigFileManager:1595 - The Die is : DIE433
+2025-07-17 00:35:02,493 [INFO] ProjectBuilder:5496 - Time for Generating toolchain IDE Files: 1116mS.
+2025-07-17 00:35:02,493 [INFO] ProjectBuilder:3463 - Time for Copy CMSIS : 0mS.
+2025-07-17 00:35:02,495 [INFO] ProjectBuilder:3463 - Time for Copy CMSIS : 0mS.

@@ -1,0 +1,39 @@
+#include <gui/screen1_screen/Screen1View.hpp>
+
+Screen1View::Screen1View()
+{
+
+}
+
+void Screen1View::setupScreen()
+{
+    Screen1ViewBase::setupScreen();
+}
+
+void Screen1View::tearDownScreen()
+{
+    Screen1ViewBase::tearDownScreen();
+}
+void Screen1View::rpm(int data)
+{
+	double speed=60.5;
+
+
+	Unicode::snprintf(textArea2Buffer, TEXTAREA2_SIZE, "%d", speed);
+	textArea2.resizeToCurrentTextWithAlignment();
+	int textWidth = textArea2.getTextWidth();
+	int x = (480 - textWidth) / 2;
+	textArea2.setX(x);
+	textArea2.invalidate();
+	imageProgress1.setValue(data);
+	imageProgress1.invalidate();
+	Unicode::snprintf(textArea3Buffer, TEXTAREA3_SIZE, "%d", data);
+	int textWidth1 = textArea3.getTextWidth();
+    int x1 = ((480 - textWidth1) / 2)-20;
+	textArea3.setX(x1);
+	textArea3.invalidate();
+
+
+
+
+}
